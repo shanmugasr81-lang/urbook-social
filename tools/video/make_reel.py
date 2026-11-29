@@ -9,6 +9,8 @@ Spec JSON = StoryReel props plus:
   "voice": "bm_george",          Kokoro British voice (bf_alice bf_emma bf_isabella bf_lily bm_daniel bm_fable bm_george bm_lewis)
   "speed": 1.0,
   "offer": "first" | "returning" | {chip, end}   (codes from the urbook offer rules)
+  "sfx": true | false            subtle pop on each new caption + whoosh into the end card (29 Nov 2026).
+                                 Default on; off for keepSound reels unless set to true. See tools/video/sfx.py.
   scene "say": the line spoken over that scene (scene is lengthened to fit it).
 Media paths are relative to the repo root (copied into remotion/public/ for the render).
 Voice is synthetic (Kokoro-82M, Apache-2.0) -> tick the platform's AI-generated label when posting.
@@ -70,10 +72,16 @@ def main():
     cmd = ['npx', 'remotion', 'render', 'src/index.jsx', 'StoryReel', raw, f'--props={props}', '--log=error']
     if CHROME: cmd.append(f'--browser-executable={CHROME}')
     subprocess.run(cmd, cwd=RM, check=True)
+    if spec.get('sfx', not spec.get('keepSound')):   # 29 Nov 2026: subtle effects, under the voice
+        sys.path.insert(0, os.path.dirname(__file__)); import sfx
+        withfx = os.path.join(OUT, f'{name}-fx.mp4'); sfx.mix(raw, spec, withfx); os.replace(withfx, raw)
     # loudness to -14 LUFS (Instagram/TikTok), H.264 high, faststart
     subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', raw, '-af', 'loudnorm=I=-14:TP=-1.5:LRA=11',
         '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '160k',
         '-movflags', '+faststart', final], check=True)
     os.remove(raw); print(final)
+    # 29 Nov 2026: storyboard + pre-post check (tools/video/storyboard.py). A FAIL means fix and render again.
+    r = subprocess.run([sys.executable, os.path.join(os.path.dirname(__file__), 'storyboard.py'), final, props])
+    if r.returncode: print('STORYBOARD FAIL – fix the findings above before queueing this reel')
 
 if __name__ == '__main__': main()

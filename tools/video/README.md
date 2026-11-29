@@ -41,3 +41,8 @@ on the release `model-whisper-base.en` of this repo, and `setup.sh` downloads it
 - Spec: `"keepSound": true` – the clip's own voice + music play exactly as recorded; no music bed, no Kokoro voice. Scenes use `start` / `seconds` to cut; captions = the words Shan says (he types them, or Whisper once its model is in models/whisper/).
 - Still added: subtitles, urbook logo, offer chip, end card "Book at urbooktravel.com".
 - Music already inside the video must be licensed for business use (our own, or royalty-free). For an Instagram/TikTok trending sound, export WITHOUT that music and add the sound in the app when posting – a copyrighted track baked into the file can be muted or blocked.
+
+## Storyboard check + sound effects (29 Nov 2026)
+- `python3 tools/video/storyboard.py <reel.mp4> <props.json|reel.srt>` – one picture with a frame from every beat (text areas yellow, faces red) + PASS/WARN/FAIL: text over a face, too much text, length 15–45 s, −14 LUFS, hook in frame 1, beats over 4 s, hook over 6 words. `make_reel.py` runs it at the end; a FAIL is fixed before queueing.
+- `python3 tools/video/sfx.py make` builds `audio/sfx/pop.wav` + `whoosh.wav` (synthesised, urbook-owned). `make_reel.py` mixes a pop at each new caption and a whoosh into the end card (`"sfx": false` turns it off; keepSound reels are off unless `"sfx": true`). Tested on the 26 Nov reel: effects ~10 dB under the voice, loudness unchanged at −14.2 LUFS.
+- Style: `reels/STYLE-GUIDE.md`.

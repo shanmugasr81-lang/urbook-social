@@ -43,6 +43,6 @@ Agents (social, learn-social) and Claude follow this for every reel. Hard rules 
 6. **One booking line** at the end (offer + urbooktravel.com) – the caption carries the search phrases and one CTA.
 
 ## 5. Every post, before Metricool
-Subtitles (`.srt` from the script), urbook logo, offer, end card, loudness −14 LUFS – all done by `python3 tools/video/make_reel.py reels/specs/<name>.json`. Tick the AI-generated label when the voice is synthetic. Queue **for Shan's review** – never publish.
+Subtitles (`.srt` from the script), urbook logo, offer, end card, subtle sound effects (pop on each new caption, whoosh into the end card – 29 Nov), loudness −14 LUFS, then the **storyboard check** – all done by `python3 tools/video/make_reel.py reels/specs/<name>.json`. Look and words follow **`reels/STYLE-GUIDE.md`** (29 Nov, from our own best reels). A storyboard **FAIL** is fixed and re-rendered before queueing; the `<name>-storyboard.jpg` goes with the owner message. Tick the AI-generated label when the voice is synthetic. Queue **for Shan's review** – never publish.
 
 Examples: `reels/specs/holiday-uk-scotland-3day.json` (photos, 3-day tour), `reels/specs/holiday-nepal-ebc-natural.json` (video clips).

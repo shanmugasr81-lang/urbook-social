@@ -5,7 +5,7 @@ set -u
 cd "$(dirname "$0")"
 CH="$(python3 -c 'from playwright.sync_api import sync_playwright as s; p=s().start(); print(p.chromium.executable_path); p.stop()' 2>/dev/null || true)"
 export URBOOK_CHROME="$CH" PUPPETEER_EXECUTABLE_PATH="$CH" CHROME_PATH="$CH"
-pip install --break-system-packages -q faster-whisper "av>=11,<14" yt-dlp kokoro-onnx soundfile >/dev/null 2>&1   # av 14+ breaks faster-whisper audio decoding (26 Nov 2026)
+pip install --break-system-packages -q faster-whisper "av>=11,<14" yt-dlp kokoro-onnx soundfile "opencv-python-headless<5" >/dev/null 2>&1   # av 14+ breaks faster-whisper audio decoding (26 Nov 2026)
 (cd remotion && npm install --silent --no-audit --no-fund >/dev/null 2>&1)
 ok(){ echo "PASS  $1"; }; bad(){ echo "FAIL  $1 – $2"; }
 T=$(mktemp -d)
@@ -33,3 +33,7 @@ python3 -c "
 import soundfile as sf; from kokoro_onnx import Kokoro
 k=Kokoro('$K/kokoro-v1.0.onnx','$K/voices-v1.0.bin'); a,sr=k.create('Hello from urbook.',voice='bm_george',lang='en-gb'); assert len(a)>sr*0.5
 " >/dev/null 2>&1 && ok "Voice (Kokoro, bf_/bm_ British voices)" || bad Voice "Kokoro did not speak"
+
+# 7 Storyboard check + sound effects (29 Nov 2026). OpenCV 4.x – 5.x dropped the face models the check uses.
+python3 -c "import cv2,os; assert os.path.exists(os.path.join(cv2.data.haarcascades,'haarcascade_frontalface_default.xml'))" >/dev/null 2>&1 && ok "Storyboard check (OpenCV $(python3 -c 'import cv2;print(cv2.__version__)'))" || bad Storyboard "OpenCV 4 face model missing"
+python3 sfx.py make >/dev/null 2>&1 && ok "Sound effects (audio/sfx/pop.wav, whoosh.wav)" || bad SFX "could not build"
