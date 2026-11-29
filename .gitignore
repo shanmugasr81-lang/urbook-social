@@ -4,3 +4,5 @@ tools/video/remotion/public/
 models/kokoro/
 tools/video/remotion/public/vo/
 models/whisper/
+reels/inbox/**/*.mp4
+reels/inbox/**/*.mov
