@@ -1,0 +1,57 @@
+{
+ "name": "parking-5am-no-lift",
+ "voice": "bm_daniel",
+ "speed": 1.0,
+ "music": "audio/airport-calm.m4a",
+ "offer": {
+  "chip": "£10 off your first booking · URFIRST10",
+  "end": "First booking? URFIRST10 = £10 off or WELCOMEUR = 10% off · one code per booking"
+ },
+ "end": {
+  "title": "Heathrow airport parking",
+  "line": "Meet & Greet · Park & Ride · Self Park",
+  "cta": "Book at urbook.co.uk"
+ },
+ "scenes": [
+  {
+   "seconds": 2.4,
+   "src": "backgrounds/parking/pexels-17580917.jpg",
+   "hook": "Stop begging for a *3am* Heathrow lift",
+   "say": "Stop begging for a 3am Heathrow lift.",
+   "spoken": "Stop begging for a three A M Heathrow lift.",
+   "caption": " "
+  },
+  {
+   "seconds": 2.6,
+   "src": "backgrounds/airport/pexels-13716228.jpg",
+   "caption": "1 · *Meet & Greet* at the terminal",
+   "say": "One. Meet and Greet. Keys handed over at the terminal."
+  },
+  {
+   "seconds": 2.4,
+   "src": "backgrounds/parking/pexels-17051849.jpg",
+   "caption": "2 · *Park & Ride*",
+   "say": "Two. Park and Ride. Then the shuttle in."
+  },
+  {
+   "seconds": 2.4,
+   "src": "backgrounds/parking/pexels-18344080.jpg",
+   "caption": "3 · *Self Park*",
+   "say": "Three. Self Park. Park it yourself."
+  },
+  {
+   "seconds": 2.4,
+   "src": "backgrounds/airport/pexels-1381416.jpg",
+   "caption": "Nobody else up at *3am*",
+   "say": "Nobody else is up at 3am.",
+   "spoken": "Nobody else is up at three A M."
+  },
+  {
+   "seconds": 2.4,
+   "src": "backgrounds/parking/pexels-17580917.jpg",
+   "caption": "Your *5am* flight – no lift",
+   "say": "Your 5am flight. No lift needed.",
+   "spoken": "Your five A M flight. No lift needed."
+  }
+ ]
+}

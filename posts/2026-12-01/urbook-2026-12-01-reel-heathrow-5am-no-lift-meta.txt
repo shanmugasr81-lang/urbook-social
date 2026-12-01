@@ -1,0 +1,12 @@
+voice: bm_daniel
+music: audio/airport-calm.m4a (last used 31 Oct 2026)
+spec: reels/specs/parking-5am-no-lift.json
+plan: daily plan 12-01 (lesson 92a1c046) · Family logistics · "Your 5am Heathrow flight doesn't need a lift. 3 ways, no stress." – transfer option swapped for Park & Ride/Self Park (standalone taxis paused, lesson 5937f150)
+hook: Stop begging for a 3am Heathrow lift (hookscore 83.2; 8 hooks scored, top-scoring 100 hook ran to 4 lines – storyboard FAIL – so the best short UK hook was used)
+learned from: none fits – parking/reels/instagram|tiktok/notes.md have no reference sections yet; idea I-20261129 (Thu) n/a; lessons: 92a1c046, 62e29c12, eadfd59e, 6b6f99f8, 21b0ac09, df73f890
+challenge: none (Tuesday – challenge only Thu/Sat)
+offer: URFIRST10 / WELCOMEUR · seasonal: none live (BLACKFRIDAY5 ended 1 Dec)
+photos: parking/pexels-17580917, airport/pexels-13716228, parking/pexels-17051849, parking/pexels-18344080, airport/pexels-1381416 (all last used 7–14 Nov, LRU – no unused fitting photo without plates/aircraft/brand)
+storyboard: WARN (2 findings: 7-word hook, 2-line caption beat 2) · 19.9 s · -14.2 LUFS
+compliance: PASS
+status: waiting for Shan's APPROVE (traceId social-20261201-0749)
