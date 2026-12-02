@@ -1,0 +1,17 @@
+voice: bm_lewis
+music: audio/sunrise-journey.m4a (last used 21 Oct 2026 – least recently used bed; previous reel bm_daniel + airport-calm)
+spec: reels/specs/holiday-kerala-houseboat-january.json
+plan: daily plan 12-02 (lesson 92a1c046) · Holiday dream · "Stop spending January in grey London. Kerala's backwaters, 1 houseboat."
+package: South India Backwaters and Hill Station – Kochi, Munnar and Alleppey (SIN-BW5-SOM, active, read from Holidays 2 Dec 2026) – no price shown
+hook: Stop spending January in grey London (hookscore 83.2; 8 hooks scored, top 84.4 'Nobody tells you Kerala's backwaters are 5 days away' rejected as misleading)
+hook formula: The Objection / contrast (plan hook) · loop: last line 'Still in grey London?'
+learned from: I-20261201-2 (plan hook as written + 'next stop' journey framing) · holiday/reels/instagram/notes.md › Dolomites 'Welcome to…' slideshow · lessons: 92a1c046, 62e29c12, eadfd59e, c2977f01, 1e7549f2, afac58e7, 4ee762ba, 21b0ac09, df73f890
+challenge: none (Wednesday – challenge only Thu/Sat)
+reply prompt: Grey London or this? 👇
+offer: URFIRST10 / WELCOMEUR · seasonal: none live
+photos: holiday/packages/uk-london-3day, holiday/unsplash-ii0oWs5abCo (houseboat; last used 5 Nov, rest ends 3 Dec – only Kerala houseboat photo), holiday/packages/india-kerala-munnar, holiday/packages/india-classic-south (same houseboat shot, other crop)
+video: none (no Kerala clips in videos.json)
+storyboard: PASS · 20.4 s · -14.5 LUFS (two-pass loudnorm applied after make_reel's -15.4)
+caption: caption.py REVIEW (only WARN: link in caption – kept per lesson e33f3ab2) · detect.py human score 72.4
+compliance: PASS
+status: waiting for Shan's APPROVE (traceId social-20261202-0749)

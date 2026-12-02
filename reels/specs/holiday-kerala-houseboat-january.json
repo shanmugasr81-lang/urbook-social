@@ -1,0 +1,54 @@
+{
+ "name": "holiday-kerala-houseboat-january",
+ "voice": "bm_lewis",
+ "speed": 1.0,
+ "music": "audio/sunrise-journey.m4a",
+ "offer": {
+  "chip": "£10 off your first booking · URFIRST10",
+  "end": "First booking? URFIRST10 = £10 off or WELCOMEUR = 10% off · one code per booking"
+ },
+ "end": {
+  "title": "South India Backwaters & Hill Station",
+  "line": "5 days · Munnar · Alleppey houseboat · Fort Kochi",
+  "cta": "Book at urbooktravel.com"
+ },
+ "scenes": [
+  {
+   "seconds": 2.5,
+   "src": "backgrounds/holiday/packages/uk-london-3day.jpg",
+   "hook": "Stop spending *January* in grey London",
+   "say": "Stop spending January in grey London.",
+   "caption": " "
+  },
+  {
+   "seconds": 2.5,
+   "src": "backgrounds/holiday/unsplash-ii0oWs5abCo.jpg",
+   "caption": "*Kerala*, 1 houseboat",
+   "say": "Kerala's backwaters. One houseboat."
+  },
+  {
+   "seconds": 2.6,
+   "src": "backgrounds/holiday/packages/india-kerala-munnar.jpg",
+   "caption": "Day 1–2: *Munnar* tea",
+   "say": "Days one and two. The tea hills of Munnar."
+  },
+  {
+   "seconds": 2.4,
+   "src": "backgrounds/holiday/packages/india-classic-south.jpg",
+   "caption": "Day 3: *houseboat* night",
+   "say": "Day three. A night on the houseboat."
+  },
+  {
+   "seconds": 2.5,
+   "src": "backgrounds/holiday/packages/india-kerala-munnar.jpg",
+   "caption": "Your own *driver*",
+   "say": "Your own driver. Breakfast every day."
+  },
+  {
+   "seconds": 2.6,
+   "src": "backgrounds/holiday/unsplash-ii0oWs5abCo.jpg",
+   "caption": "Still in grey *London*?",
+   "say": "Or still spending January in grey London?"
+  }
+ ]
+}
