@@ -1,0 +1,24 @@
+{
+ "name": "holiday-trust-who-runs-your-tour",
+ "voice": "bf_isabella",
+ "speed": 1.0,
+ "music": "audio/08-spice-route.m4a",
+ "offer": {
+  "chip": "£10 off your first booking · URFIRST10",
+  "end": "First booking? URFIRST10 = £10 off or WELCOMEUR = 10% off · one code per booking"
+ },
+ "end": {
+  "title": "Holidays from the UK",
+  "line": "Licensed, checked partners · a signed agreement behind every trip",
+  "cta": "Book at urbooktravel.com"
+ },
+ "scenes": [
+  {"seconds": 2.8, "src": "backgrounds/holiday/packages/india-golden-triangle.jpg", "hook": "Nobody tells you who runs your *tour*", "say": "Nobody tells you who actually runs your holiday tour. You should ask.", "caption": " "},
+  {"seconds": 2.3, "src": "backgrounds/holiday/unsplash-smUAKwMT8XA.jpg", "caption": "So *ask*.", "say": "So ask, before you pay."},
+  {"seconds": 2.3, "src": "backgrounds/holiday/packages/europe-austria.jpg", "caption": "*Licensed*.", "say": "We check every partner's licence."},
+  {"seconds": 2.3, "src": "backgrounds/holiday/packages/uk-stonehenge.jpg", "caption": "*Checked*.", "say": "And that they're allowed to operate."},
+  {"seconds": 2.3, "src": "backgrounds/holiday/unsplash-jpTT_SAU034.jpg", "caption": "*Signed*.", "say": "A signed agreement behind every trip."},
+  {"seconds": 2.4, "src": "backgrounds/holiday/packages/europe-italy.jpg", "caption": "*Local*.", "say": "Every package shows its local operators."},
+  {"seconds": 2.6, "src": "backgrounds/holiday/packages/europe-switzerland.jpg", "caption": "Now you know who runs your *tour*", "say": "Now you know who runs your tour."}
+ ]
+}

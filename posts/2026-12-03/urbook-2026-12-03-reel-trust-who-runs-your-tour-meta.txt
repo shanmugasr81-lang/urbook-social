@@ -1,0 +1,19 @@
+voice: bf_isabella
+music: audio/08-spice-route.m4a (last used 29 Oct 2026; previous reel bm_lewis + sunrise-journey – new pair)
+spec: reels/specs/holiday-trust-who-runs-your-tour.json
+plan: daily plan 12-03 (lesson 92a1c046) · Trust · "Nobody tells you who actually runs your holiday tour. You should ask."
+hook: Nobody tells you who actually runs your holiday tour. You should ask. (spoken; hookscore 85.6 STRONG, top of 8) · on screen "Nobody tells you who runs your tour" (7 words)
+hook formula: Nobody Tells You (SECRET) · loop: last line "Now you know who runs your tour"
+learned from: I-20261202-1 (one-word-per-shot: Licensed. Checked. Signed. Local.) · holiday/reels/instagram/notes.md › 'What do you want to be?' one-word-per-shot montage · lessons: 92a1c046, 62e29c12, 1e7549f2, eadfd59e, c2977f01, afac58e7, c9f77536, df73f890, e46d9b09, 21b0ac09, 42db4795
+facts used: BRAND FACTS holiday partner vetting (licence checked, eligible to operate, signed agreement); package cards list local operators (lesson c9f77536) – no partner named
+challenge: Which country's flag isn't a rectangle? · answer: Nepal · source: Britannica 'flag of Nepal' / CIA World Factbook (search results 3 Dec 2026) – no Nepal footage used so the reel doesn't give it away
+reply prompt: Do you ask who runs your tour? Yes or not yet 👇
+offer: URFIRST10 / WELCOMEUR · seasonal: none live (discount table has no limited offer)
+news: none – WebFetch not in this session; CAA Black Friday holiday-fraud warning seen in search titles only, not verified, not used
+photos: holiday/packages/india-golden-triangle (cover), holiday/unsplash-smUAKwMT8XA (Sigiriya), holiday/packages/europe-austria, holiday/packages/uk-stonehenge, holiday/unsplash-jpTT_SAU034 (Ella bridge), holiday/packages/europe-italy, holiday/packages/europe-switzerland – all checked by eye, no recognisable faces
+video: none (no clip fits a trust reel without hinting the Nepal answer)
+storyboard: WARN (4 findings: 4.2 s hook shot, 7-word hook, 2-line last caption) · 22.4 s · -14.1 LUFS
+caption: caption.py REVIEW (WARNs: link in caption – kept per lesson e33f3ab2; 2 asks – challenge + link) · search terms 2/2
+compliance: PASS
+AI label: synthetic voice → IG isAiGenerated true, TikTok isAigc true, YouTube isAiGeneratedContent true
+status: waiting for Shan's APPROVE (traceId social-20261203-0749)
