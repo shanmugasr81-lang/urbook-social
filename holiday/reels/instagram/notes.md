@@ -101,3 +101,59 @@
 - urbook match: Indonesia – Bali Ubud and Seminyak Luxury (6 days); the same shape fits any pillar, e.g. a TRUST reel: question + one-word answers.
 - Our version: our own question, 5–6 one-word answers in our words, licensed faceless footage, Kokoro voice for the question only, our bed, loop to frame 1, end card. Formula: The Verbatim Question.
 - Never: reuse their footage, voice, music or exact words.
+
+## Top-down drone 'stay here for hours' (Drive reference ScreenRecording_11-26-2026 00-52-05_1.mp4, digested 4 Dec 2026; recording not stored)
+- Hook (0–3 s): straight-down drone shot of cracked salt flats with one tiny figure lying in the middle; no on-screen hook, only a short calm caption line about lingering there.
+- Format: 29 s, 5 cuts (~5 s per shot) – slow top-down drone over textured ground, a beach edge and a resort, each shot holding long; love-song music.
+- Text style: none on the video; the caption carries the mood line.
+- Audio: a sung love song (theirs – never used).
+- Why it works: the scale (tiny person, huge pattern) stops the scroll and the long holds feel calm, so people watch to the end and replay.
+- urbook match: Sri Lanka south coast or the South India Backwaters and Hill Station (5 days, Kerala) – only places in a live itinerary.
+- Our version: licensed top-down drone clips of that live place, no identifiable person (or Shan's own consented clip), one short UK line on screen ('Grey London or this?'), our calm bed, offer chip + end card. Formula: The Reveal (slow).
+- Never: reuse their footage, music or caption words.
+
+## 'Welcome to…' + spaced place-name island montage (Drive reference ScreenRecording_11-26-2026 00-52-56_1.mp4, digested 4 Dec 2026; recording not stored)
+- Hook (0–3 s): someone walking away up a white dune towards the sea, small serif 'Welcome to…' in the sky; at ~4 s the place name appears in wide-spaced capitals.
+- Format: 16 s, 10 cuts – a 4 s opener, then a new shot every ~1.2 s (trees, camels, lagoon, dunes), ends back on the opening shot (loop).
+- Text style: two text states only – 'Welcome to…' then the spaced-capital name, top-centre.
+- Audio: music only (theirs – never used).
+- Why it works: same shape as the Dolomites note above – a calm welcome then fast proof; the loop back to shot 1 lifts replays. Second reference with this shape.
+- urbook match: no live package for this island – use the shape with a live destination (e.g. Sri Lanka, Kerala backwaters, Scotland 3-day tour).
+- Our version: 'Welcome to…' + spaced place name over our licensed clips of a live package, ~1.2 s shots, faceless or walking-away figure only, loop to frame 1, our bed, offer + end card. Formula: The Reveal.
+- Never: reuse their footage, music or words; never show a place we don't sell.
+
+## 'Travelling is a waste of money?' signal-loss reveal (Drive reference ScreenRecording_11-26-2026 00-54-22_1.mp4, digested 4 Dec 2026; recording not stored)
+- Hook (0–3 s): black screen, yellow text stating the common objection that travel wastes money, then 'Seriously????'.
+- Format: 32 s, effectively one reveal – after the objection the screen shows a phone signal icon dropping (5G → 4G → E → No Service) on black, then a thin strip of footage opens into a full-screen Himalayan lake and snowy peaks held for ~17 s.
+- Text style: big yellow text on black, centred, 2 lines max; then no text over the landscape.
+- Audio: music only (theirs – never used).
+- Why it works: it argues with the viewer (objection), builds tension with a countdown everyone recognises (losing signal = going remote), then pays off with one stunning held view.
+- urbook match: Nepal holidays (live destination) – the landscape must be from a live Nepal itinerary stop.
+- Our version: our words for the objection in yellow on black, the signal-bars countdown as simple graphics we make, then licensed footage of a live Nepal stop held long; Kokoro British voice optional for one line; our bed; offer chip + end card. Formula: The Objection.
+- Never: reuse their footage, music or exact lines.
+
+## Polar wildlife montage with tiny place title (Drive reference ScreenRecording_11-26-2026 00-55-16_1.mp4, digested 4 Dec 2026; recording not stored)
+- Hook (0–3 s): from a small boat, ice walls right beside the viewer (POV arrival), with a small serif place title and three emojis fixed top-centre.
+- Format: 17 s, 10 cuts (~1.6 s) – arrival POV, swimming animals, close animal shots, ship in sea ice, glacier, sunset ice; the title never changes.
+- Text style: one small fixed title + emoji row for the whole reel.
+- Audio: music only (theirs – never used).
+- Why it works: POV arrival in frame 1 then fast 'look at this' wildlife beats; the fixed tiny title keeps the frame clean.
+- urbook match: no polar product – transfer the shape only to a live package with real wildlife stops (e.g. a Sri Lanka itinerary that includes Yala).
+- Our version: POV arrival shot of a live destination, small fixed place title + 3 emojis, ~1.5 s licensed wildlife/scenery shots, our bed, offer + end card. Formula: The Reveal.
+- Never: reuse their footage or music; never show wildlife or places that aren't in a live itinerary.
+
+## 'Welcome to Spain' tour-guide voice + fast city cuts (Drive reference ScreenRecording_11-26-2026 12-14-34_1.mp4, digested 4 Dec 2026; recording not stored)
+- Hook (0–3 s): aerial of a city grid, small script title with a heart fixed in the sky, and a voice opening like a tour guide welcoming the passengers.
+- Format: 24.6 s, 22 cuts (~1.1 s) – aerials, a cliff-top town, palaces, cathedrals, a beach, a park; voice at ~2.4 words a second lists highlights.
+- Text style: one small script title for the whole reel, no subtitles.
+- Audio: synthetic-sounding narrator + music (theirs – never used).
+- Why it works: the 'welcome aboard' voice makes it feel like a guided trip; very fast cuts match the list rhythm.
+- urbook match: a live Europe road trip that includes Spain (Europe road trips, 1 Nov 2026 briefing) – only stops in its itinerary.
+- Our version: Kokoro British voice, our own welcome line, one stop per ~1.2 s in itinerary order, small fixed title, subtitles in the safe zone, our bed, offer chip + end card. Formula: The Reveal / list.
+- Never: reuse their footage, voice, music or words; no famous artworks on screen (copyright) – their reel shows one.
+
+## ❌ not usable – safari near-miss clip (Drive reference ScreenRecording_11-27-2026 12-46-49_1.mp4, digested 4 Dec 2026; recording not stored)
+- Hook (0–3 s): from a safari vehicle, an antelope standing on what turns out to be a crocodile; understated joke caption.
+- Format: 16.6 s, 2 cuts, mostly one handheld take until the escape.
+- Why not usable: it depends on a one-off real wildlife moment filmed by the creator; urbook has no such footage and no confirmed live safari package, and recreating it would mean copying their clip.
+- Keep only: if Shan films a real surprising moment on a trip, post it nearly uncut with a short understated caption – the moment is the hook.
