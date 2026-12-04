@@ -1,0 +1,27 @@
+1
+00:00:00,000 --> 00:00:03,160
+Wrong Heathrow terminal? Check this before you park.
+
+2
+00:00:03,210 --> 00:00:06,880
+Heathrow has four terminals. Two, three, four and five.
+
+3
+00:00:06,930 --> 00:00:09,280
+And they're not all in one place.
+
+4
+00:00:09,330 --> 00:00:12,740
+So check your terminal on your flight booking first.
+
+5
+00:00:12,790 --> 00:00:16,440
+With Meet and Greet, you hand over your keys at your terminal.
+
+6
+00:00:16,490 --> 00:00:19,990
+Or park it yourself with Park and Ride or Self Park.
+
+7
+00:00:20,040 --> 00:00:22,390
+Right terminal. No stress.

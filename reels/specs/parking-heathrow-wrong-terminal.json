@@ -1,0 +1,38 @@
+{
+ "name": "parking-heathrow-wrong-terminal",
+ "voice": "bf_alice",
+ "speed": 1.0,
+ "music": "audio/09-island-breeze.m4a",
+ "offer": {
+  "chip": "£10 off your first booking · URFIRST10",
+  "end": "First booking? URFIRST10 = £10 off or WELCOMEUR = 10% off · one code per booking"
+ },
+ "end": {
+  "title": "Heathrow airport parking",
+  "line": "Terminals 2, 3, 4 and 5",
+  "cta": "Book at urbooktravel.com"
+ },
+ "scenes": [
+  {"seconds": 2.4, "src": "backgrounds/airport/pexels-13716228.jpg",
+   "hook": "Wrong *Heathrow* terminal?",
+   "say": "Wrong Heathrow terminal? Check this before you park.", "caption": " "},
+  {"seconds": 2.6, "src": "backgrounds/airport/pexels-2833379.jpg",
+   "caption": "4 terminals: *2, 3, 4, 5*",
+   "say": "Heathrow has four terminals. Two, three, four and five."},
+  {"seconds": 2.4, "src": "backgrounds/flight/pexels-18090300.jpg",
+   "caption": "They're not all in *one* place",
+   "say": "And they're not all in one place."},
+  {"seconds": 2.6, "src": "backgrounds/parking/pexels-19184902.jpg",
+   "caption": "Check your *terminal* first",
+   "say": "So check your terminal on your flight booking first."},
+  {"seconds": 2.6, "src": "backgrounds/parking/pexels-18344080.jpg",
+   "caption": "Keys at your *terminal*",
+   "say": "With Meet and Greet, you hand over your keys at your terminal."},
+  {"seconds": 2.4, "src": "backgrounds/parking/pexels-17580917.jpg",
+   "caption": "Or *Self Park* yourself",
+   "say": "Or park it yourself with Park and Ride or Self Park."},
+  {"seconds": 2.4, "src": "backgrounds/airport/pexels-13716228.jpg",
+   "caption": "Right *terminal*, no stress",
+   "say": "Right terminal. No stress."}
+ ]
+}

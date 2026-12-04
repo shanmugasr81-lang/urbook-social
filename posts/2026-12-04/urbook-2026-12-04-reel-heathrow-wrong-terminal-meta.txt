@@ -1,0 +1,19 @@
+voice: bf_alice
+music: audio/09-island-breeze.m4a (last used 5 Nov 2026 – oldest bed not in the last 8 posts, lesson 0c265629; previous reel bf_isabella + 08-spice-route – new pair)
+spec: reels/specs/parking-heathrow-wrong-terminal.json
+plan: daily plan 12-04 (lesson 92a1c046) · Heathrow hacks · "You picked the wrong Heathrow terminal? 4 terminals, 4 different car parks." – "4 different car parks" not provable, dropped
+hook: Wrong Heathrow terminal? Check this before you park. (spoken; hookscore 100 STRONG, top of 8) · on screen "Wrong Heathrow terminal?" (3 words, 2 lines)
+hook formula: Wrong Way Right Way (PROBLEM -> FIX) · loop: last line "Right terminal. No stress."
+learned from: none fits – parking/reels/instagram|tiktok/notes.md have no reference sections; newest ideas note I-20261202 is for the 3 Dec trust reel · lessons: 92a1c046, 62e29c12, 1e7549f2, eadfd59e, 6b6f99f8, 6f6bc170, 21b0ac09, 42db4795, df73f890, 0c265629, 385d0be8
+facts used: Heathrow has 4 terminals (2, 3, 4, 5) – WebSearch 4 Dec 2026 (heathrowexpress.com terminal map, wikivoyage) titles only; BRAND FACTS Meet & Greet / Park & Ride / Self Park
+challenge: none (Friday – challenge only Thu/Sat)
+reply prompt: Which terminal do you fly from most? 2, 3, 4 or 5 👇
+offer: URFIRST10 / WELCOMEUR · seasonal: none live (discount table has no limited offer)
+news: none (search titles only, no verified news item)
+photos (closest match – parking pool exhausted, KB ad812729): airport/pexels-13716228 (cover + loop, used 1 Dec), airport/pexels-2833379, flight/pexels-18090300 (never used), parking/pexels-19184902, parking/pexels-18344080, parking/pexels-17580917 – none is Heathrow itself; no faces, no plates, no aircraft close-up in frame 1
+video: none (parking/videos has no clips)
+storyboard: WARN (1 finding: 2-line caption beat 3) · 25.0 s · -14.3 LUFS
+caption: caption.py REVIEW (WARN: link in caption – kept per lesson e33f3ab2) · humanize run
+compliance: PASS
+AI label: synthetic voice -> IG isAiGenerated true, TikTok isAigc true, YouTube isAiGeneratedContent true
+status: waiting for Shan's APPROVE (traceId social-20261204-0749)
