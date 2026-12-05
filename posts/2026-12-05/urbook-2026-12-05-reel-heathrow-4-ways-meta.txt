@@ -1,0 +1,19 @@
+voice: bm_daniel
+music: audio/05-lofi-departures.m4a (last used 14 Nov 2026 – oldest parking bed not in the last 8 posts, lesson 0c265629; previous reel bf_alice + 09-island-breeze – new pair)
+spec: reels/specs/parking-heathrow-4-ways-side-by-side.json
+plan: daily plan 12-05 (lesson 92a1c046) · Parking explained · "Stop overpaying at Heathrow. 4 ways to park, compared for you." – plan said Carousel; REEL PROCESS in the prompt (no carousels) wins → reel. "overpaying" not provable without a price read today – dropped
+hook: Nobody tells you there are 4 ways to park at Heathrow. (spoken; hookscore 84.4 STRONG, top of 8; split over 2 shots) · on screen "4 ways to park at Heathrow" (6 words, 2 lines)
+hook formula: Nobody Tells You (SECRET) + side-by-side list · loop: last line "Four ways to park. Now you know."
+learned from: I-20261204-2 (SIDE-BY-SIDE, paid-vs-free pattern, plan day 9) · lessons: 92a1c046, 62e29c12, 1e7549f2, eadfd59e, c2977f01, df73f890, e46d9b09, 21b0ac09, 42db4795, 5cb2372f, 0c265629, 385d0be8, e33f3ab2, 12f8d712 · notes.md: parking notes have no reference sections – none fits
+facts used: BRAND FACTS Meet & Greet / Park & Ride / Self Park / Park, Sleep & Fly (Heathrow only)
+challenge: Which Heathrow terminal closed in 2015? · answer: Terminal 1 · source: businesstraveller.com 'Heathrow T1 closes today' (29 Jun 2015), internationalairportreview.com 'Terminal 1 closes after 47 years' (search results 5 Dec 2026)
+reply prompt: Which one are you? 1, 2, 3 or 4 👇
+offer: URFIRST10 / WELCOMEUR · seasonal: none live (discount table has no limited offer)
+news: none – only 2025-dated Christmas getaway items in search, no verified item from the last 14 days; WebFetch not in session
+photos (closest match – parking/airport pool all used within 28 days; 15216662 + 16896042 have readable plates): parking/pexels-17051849 (cover + loop), flight/pexels-735236, airport/pexels-13716228, airport/pexels-1381416, parking/pexels-19184902, parking/pexels-17580917, airport/pexels-2833379, flight/pexels-33976726 – none is Heathrow itself; no faces, no readable plates, no aircraft close-up in frame 1. parking/pexels-18344080 dropped (storyboard face false-positive FAIL)
+video: none (parking/videos has no clips)
+storyboard: PASS · 26.3 s · -14.1 LUFS
+caption: caption.py REVIEW (WARNs: link in caption – kept per lesson e33f3ab2; asks = challenge + reply + link) · search terms 2/2 · detect human score 63 REVIEW
+compliance: PASS
+AI label: synthetic voice -> IG isAiGenerated true, TikTok isAigc true, YouTube isAiGeneratedContent true
+status: waiting for Shan's APPROVE (traceId social-20261205-0749)

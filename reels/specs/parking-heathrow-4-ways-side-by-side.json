@@ -1,0 +1,72 @@
+{
+ "name": "parking-heathrow-4-ways-side-by-side",
+ "voice": "bm_daniel",
+ "speed": 1.0,
+ "music": "audio/05-lofi-departures.m4a",
+ "offer": {
+  "chip": "£10 off your first booking · URFIRST10",
+  "end": "First booking? URFIRST10 = £10 off or WELCOMEUR = 10% off · one code per booking"
+ },
+ "end": {
+  "title": "Heathrow airport parking",
+  "line": "4 ways to park, one place to book",
+  "cta": "Book at urbooktravel.com"
+ },
+ "scenes": [
+  {
+   "seconds": 2.2,
+   "src": "backgrounds/parking/pexels-17051849.jpg",
+   "hook": "4 ways to park at *Heathrow*",
+   "say": "Nobody tells you there are four ways",
+   "caption": " "
+  },
+  {
+   "seconds": 1.8,
+   "src": "backgrounds/flight/pexels-735236.jpg",
+   "caption": "Side by *side*",
+   "say": "to park at Heathrow."
+  },
+  {
+   "seconds": 2.8,
+   "src": "backgrounds/airport/pexels-13716228.jpg",
+   "caption": "1 · Meet & *Greet*",
+   "say": "One. Meet and Greet. Keys at the terminal."
+  },
+  {
+   "seconds": 2.4,
+   "src": "backgrounds/airport/pexels-1381416.jpg",
+   "caption": "Walk straight *in*",
+   "say": "Walk straight in. No shuttle wait."
+  },
+  {
+   "seconds": 2.8,
+   "src": "backgrounds/parking/pexels-19184902.jpg",
+   "caption": "2 · Park & *Ride*",
+   "say": "Two. Park and Ride. Park, then shuttle in."
+  },
+  {
+   "seconds": 2.6,
+   "src": "backgrounds/parking/pexels-17580917.jpg",
+   "caption": "3 · Self *Park*",
+   "say": "Three. Self Park. You keep your keys."
+  },
+  {
+   "seconds": 2.8,
+   "src": "backgrounds/airport/pexels-2833379.jpg",
+   "caption": "4 · Park, Sleep & *Fly*",
+   "say": "Four. Park, Sleep and Fly. A hotel night first."
+  },
+  {
+   "seconds": 2.4,
+   "src": "backgrounds/flight/pexels-33976726.jpg",
+   "caption": "Which one are *you*?",
+   "say": "Which one are you? One, two, three or four?"
+  },
+  {
+   "seconds": 2.2,
+   "src": "backgrounds/parking/pexels-17051849.jpg",
+   "caption": "4 ways. Now you *know*",
+   "say": "Four ways to park. Now you know."
+  }
+ ]
+}
