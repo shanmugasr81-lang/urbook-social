@@ -1,0 +1,66 @@
+{
+ "name": "holiday-srilanka-4-icons",
+ "voice": "bf_emma",
+ "speed": 1.0,
+ "music": "audio/07-himalaya-dawn.m4a",
+ "offer": {
+  "chip": "£10 off your first booking · URFIRST10",
+  "end": "First booking? URFIRST10 = £10 off or WELCOMEUR = 10% off · one code per booking"
+ },
+ "end": {
+  "title": "Classic Sri Lanka – 10 days",
+  "line": "Sigiriya · Ella · Yala · south coast",
+  "cta": "Book at urbooktravel.com"
+ },
+ "scenes": [
+  {
+   "seconds": 2.6,
+   "src": "backgrounds/holiday/unsplash-smUAKwMT8XA.jpg",
+   "hook": "Stop saving *Sri Lanka*",
+   "say": "Stop saving Sri Lanka for one day.",
+   "caption": " "
+  },
+  {
+   "seconds": 2.2,
+   "src": "backgrounds/holiday/unsplash-iduEaeBB_rQ.jpg",
+   "caption": "4 icons, *1* trip",
+   "say": "Four icons. One trip."
+  },
+  {
+   "seconds": 2.6,
+   "src": "backgrounds/holiday/unsplash-smUAKwMT8XA.jpg",
+   "caption": "Day 3 · *Sigiriya*",
+   "say": "Day three. Climb Sigiriya, the Lion Rock."
+  },
+  {
+   "seconds": 2.6,
+   "src": "backgrounds/holiday/unsplash-jpTT_SAU034.jpg",
+   "caption": "Day 6 · *Ella* train",
+   "say": "Day six. The hill-country train to Ella."
+  },
+  {
+   "seconds": 2.6,
+   "src": "backgrounds/holiday/unsplash-iZo_xVpa0HI.jpg",
+   "caption": "Day 8 · *Yala* safari",
+   "say": "Day eight. An early jeep safari in Yala."
+  },
+  {
+   "seconds": 2.6,
+   "src": "backgrounds/holiday/unsplash-iduEaeBB_rQ.jpg",
+   "caption": "Day 9 · south *coast*",
+   "say": "Day nine. Galle and the south coast."
+  },
+  {
+   "seconds": 2.6,
+   "src": "backgrounds/holiday/unsplash-jpTT_SAU034.jpg",
+   "caption": "Your own *driver*",
+   "say": "Ten days, with your own driver."
+  },
+  {
+   "seconds": 2.4,
+   "src": "backgrounds/holiday/unsplash-smUAKwMT8XA.jpg",
+   "caption": "Still *one day*?",
+   "say": "Still saving it for one day?"
+  }
+ ]
+}

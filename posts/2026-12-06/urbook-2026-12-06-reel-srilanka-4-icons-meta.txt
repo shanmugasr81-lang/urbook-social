@@ -1,0 +1,21 @@
+voice: bf_emma
+music: audio/07-himalaya-dawn.m4a (last used 12 Nov 2026 – oldest bed not in the last 8 posts, lesson 0c265629; previous reel bm_daniel + 05-lofi-departures – new pair; Sri Lanka voice bf_emma per reels/seasonal-plan.json)
+spec: reels/specs/holiday-srilanka-4-icons.json
+plan: daily plan 12-06 (lesson 92a1c046) · Holiday dream · "Stop saving Sri Lanka for 'one day'. 4 icons, 1 trip, your own driver."
+package: Classic Sri Lanka – Heritage, Hill Country and the South Coast – 10 Days (SL9N10D-RLX, active, read from Holidays 6 Dec 2026): Day 3 Sigiriya, Day 6 Nanu Oya–Ella train + Nine Arches, Day 8 Yala jeep safari (included), Day 9 Galle + south coast; private car with English-speaking driver – no price shown
+hook: Stop saving Sri Lanka for one day. (spoken; hookscore 83.2 STRONG, plan hook; top of 8 was 84.4 'Nobody tells you Sri Lanka fits in 10 days' – not used, 'Nobody tells you' ran yesterday) · on screen "Stop saving Sri Lanka" (4 words – 7-word version gave a long-hook WARN)
+hook formula: The Objection (plan) + day-by-day list · re-hook each beat with a day number · loop: last line "Still saving it for one day?"
+learned from: none from ideas notes (newest I-20261204 angles were for the Sat parking post) · holiday/reels/instagram/notes.md › 'Polar wildlife montage with tiny place title' (urbook match named a Sri Lanka itinerary with Yala) · lessons: 92a1c046, 62e29c12, 1e7549f2, eadfd59e, c2977f01, df73f890, 21b0ac09, 42db4795, 0c265629, 385d0be8, e33f3ab2, 12f8d712, 770e270d, f0cfe3bb
+challenge: none (Sunday – challenge + draw only Thu/Sat, lesson 92a1c046)
+reply prompt: Which one would you do first: 1, 2, 3 or 4? 👇
+offer: URFIRST10 / WELCOMEUR · seasonal: none live (discount table has no limited offer)
+news: none (holiday-dream plan reel)
+photos (closest match – only 4 distinct Sri Lanka photos; Sigiriya + Nine Arches last used 3 Dec, no other fitting ones): holiday/unsplash-smUAKwMT8XA (Sigiriya – cover + loop), holiday/unsplash-iduEaeBB_rQ (south coast beach, never used), holiday/unsplash-jpTT_SAU034 (Nine Arches, Ella), holiday/unsplash-iZo_xVpa0HI (Yala leopard, never used) – Unsplash licence, no faces, no plates
+video: none (no Sri Lanka clips in videos.json)
+storyboard: PASS · 23.3 s · -14.3 LUFS (leopard fur boxes = face false positive, no FAIL)
+caption: caption.py REVIEW (WARNs: link in caption – kept per lesson e33f3ab2; 2 asks = reply + link) · search terms 2/2 · detect human score 68.5 REVIEW
+compliance: PASS (no price, no banned phrases, codes exact, no URBACK5, no partner names, no invented reviews, no faces/AI people, own/free-licence media, UK spelling, flights stated as not included, train tickets subject to availability)
+AI label: synthetic voice -> IG isAiGenerated true, TikTok isAigc true, YouTube isAiGeneratedContent true
+youtube title: Sri Lanka in 10 days from the UK: Sigiriya, Ella train, Yala safari, south coast
+tiktok title: Stop saving Sri Lanka for one day – 4 icons in 10 days from the UK
+status: waiting for Shan's APPROVE (traceId social-20261206-0749)
