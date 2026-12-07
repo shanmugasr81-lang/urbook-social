@@ -1,0 +1,21 @@
+voice: bf_alice
+music: audio/lounge-evening.m4a (last used 19 Nov 2026 – oldest bed not in the last 8 posts, lesson 0c265629; previous reel bf_emma + 07-himalaya-dawn – new pair; parking voice bf_alice per SOCIAL-PROCESS.md)
+spec: reels/specs/parking-heathrow-book-it-first.json
+plan: daily plan 12-07 (lesson 92a1c046) · Offers · "Stop booking Heathrow parking last. Book it when you book your flights." – worded as "the day you book your trip" (urbook does not sell or promote flights, lessons 3141d292/770e270d)
+hook: Stop booking Heathrow parking last. (spoken; hookscore 80.2 STRONG, plan hook; top of 8 was 81.4 'Nobody tells you when to book Heathrow parking' – not used, 'Nobody tells you' ran 3 + 5 Dec) · on screen "Booking Heathrow parking last?" (4 words)
+hook formula: The Objection (plan) + Verbatim Question timeline (trip first → parking later → week before → fix) · loop: last line "So don't book Heathrow parking last."
+learned from: I-20261206-1 (REFERENCE holiday/reels/instagram/notes.md › 'What do you want to be?' one-word-per-shot – adapted as one short line per 2 s shot) + I-20261206-2 cost-irony problem→fix shape (6b6f99f8 proven) · lessons: 92a1c046, 62e29c12, 1e7549f2, eadfd59e, c2977f01, f0cfe3bb, df73f890, 21b0ac09, 42db4795, 5cb2372f, 0c265629, 385d0be8, e33f3ab2, 12f8d712, 706f25e1, 3141d292
+facts used: BRAND FACTS 4 Heathrow parking types; Cancellation Cover – cancel online up to 24 h before drop-off, refund of booking price, Cover fee not refunded (lesson 706f25e1)
+challenge: none (Monday – challenge + draw only Thu/Sat, lesson 92a1c046)
+reply prompt: Early or last minute – which are you? 👇
+offer: URFIRST10 / WELCOMEUR · seasonal: none live (discount table has no limited offer, read 7 Dec 2026)
+news: none (plan offers reel)
+photos (closest match – parking/airport pool all used within 28 days; least recently used + 2 never-used): ads/parking/parking-airport-carpark-aerial_portrait (cover + loop, last 28 Nov), airport/pexels-2833379, ads/parking/airport-terminal_portrait (28 Nov), airport/pexels-16562841 (never used), parking/pexels-15216662 (never used – number plates blurred in a render-only copy, repo file unchanged), flight/pexels-3912838 (14 Nov), parking/pexels-17580917, flight/pexels-1973183 (21 Nov) – no faces, no readable plates, no aircraft in frame 1
+video: none (parking/videos has no clips)
+storyboard: PASS · 27.2 s · -14.3 LUFS (first render WARN slow beat 8 – cancel line shortened)
+caption: caption.py REVIEW (WARN: link in caption – kept per lesson e33f3ab2) · search terms 2/2 · detect human score 70.1 REVIEW
+compliance: PASS
+AI label: synthetic voice -> IG isAiGenerated true, TikTok isAigc true, YouTube isAiGeneratedContent true
+youtube title: Heathrow parking this Christmas: don't book it last – book it with your trip
+tiktok title: Stop booking Heathrow parking last – book it the day you book your trip
+status: waiting for Shan's APPROVE (traceId social-20261207-0749)

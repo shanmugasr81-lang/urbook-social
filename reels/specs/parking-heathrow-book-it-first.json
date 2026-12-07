@@ -1,0 +1,72 @@
+{
+ "name": "parking-heathrow-book-it-first",
+ "voice": "bf_alice",
+ "speed": 1.0,
+ "music": "audio/lounge-evening.m4a",
+ "offer": {
+  "chip": "£10 off your first booking · URFIRST10",
+  "end": "First booking? URFIRST10 = £10 off or WELCOMEUR = 10% off · one code per booking"
+ },
+ "end": {
+  "title": "Heathrow airport parking",
+  "line": "Book it the day you book your trip",
+  "cta": "Book at urbooktravel.com"
+ },
+ "scenes": [
+  {
+   "seconds": 2.4,
+   "src": "ads/parking/parking-airport-carpark-aerial_portrait_960x1200.jpg",
+   "hook": "Booking Heathrow parking *last*?",
+   "say": "Stop booking Heathrow parking last.",
+   "caption": " "
+  },
+  {
+   "seconds": 2.0,
+   "src": "backgrounds/airport/pexels-2833379.jpg",
+   "caption": "Trip booked *first*",
+   "say": "The trip gets booked first."
+  },
+  {
+   "seconds": 1.8,
+   "src": "ads/parking/airport-terminal_portrait_960x1200.jpg",
+   "caption": "Parking? *Later*…",
+   "say": "Parking? Later."
+  },
+  {
+   "seconds": 2.2,
+   "src": "backgrounds/airport/pexels-16562841.jpg",
+   "caption": "Then it's the week *before*",
+   "say": "Then it's the week before you fly."
+  },
+  {
+   "seconds": 2.6,
+   "src": "/tmp/run/media/pexels-15216662-plates-blurred.jpg",
+   "caption": "Book it the *same* day",
+   "say": "Book your parking the same day you book the trip."
+  },
+  {
+   "seconds": 2.6,
+   "src": "backgrounds/flight/pexels-3912838.jpg",
+   "caption": "4 ways, one *place*",
+   "say": "Four ways to park at Heathrow, in one place."
+  },
+  {
+   "seconds": 2.2,
+   "src": "backgrounds/parking/pexels-17580917.jpg",
+   "caption": "Plans change? Add *Cover*",
+   "say": "Plans change? Add Cancellation Cover."
+  },
+  {
+   "seconds": 2.6,
+   "src": "backgrounds/flight/pexels-1973183.jpg",
+   "caption": "Cancel up to *24 h* before",
+   "say": "Cancel online up to 24 hours before."
+  },
+  {
+   "seconds": 2.2,
+   "src": "ads/parking/parking-airport-carpark-aerial_portrait_960x1200.jpg",
+   "caption": "Don't book it *last*",
+   "say": "So don't book Heathrow parking last."
+  }
+ ]
+}
