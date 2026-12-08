@@ -1,0 +1,26 @@
+{
+ "name": "parking-heathrow-christmas-3-mistakes",
+ "voice": "bm_daniel",
+ "speed": 1.0,
+ "music": "audio/06-acoustic-roadtrip.m4a",
+ "offer": {
+  "chip": "£10 off your first booking · URFIRST10",
+  "end": "First booking? URFIRST10 = £10 off or WELCOMEUR = 10% off · one code per booking"
+ },
+ "end": {
+  "title": "Heathrow airport parking",
+  "line": "Sorted before Christmas",
+  "cta": "Book at urbooktravel.com"
+ },
+ "scenes": [
+  {"seconds": 2.6, "src": "backgrounds/airport/pexels-13716228.jpg", "hook": "Christmas at *Heathrow*: 3 mistakes", "say": "Christmas at Heathrow: three mistakes that cost your family time.", "caption": " "},
+  {"seconds": 2.2, "src": "backgrounds/flight/pexels-18090300.jpg", "caption": "1 · Wrong *terminal*", "say": "One. Heading for the wrong terminal."},
+  {"seconds": 2.4, "src": "backgrounds/airport/pexels-1381416.jpg", "caption": "T2, T3, T4 or *T5*?", "say": "Heathrow has four. Check yours first."},
+  {"seconds": 2.4, "src": "backgrounds/parking/pexels-17051849.jpg", "caption": "2 · Parking left *last*", "say": "Two. Parking left to the last week."},
+  {"seconds": 2.2, "src": "backgrounds/flight/pexels-33976726.jpg", "caption": "Book it with your *trip*", "say": "Book it when you book your trip."},
+  {"seconds": 2.4, "src": "backgrounds/parking/pexels-19184902.jpg", "caption": "3 · The shuttle *wait*", "say": "Three. A shuttle wait with kids and bags."},
+  {"seconds": 2.6, "src": "ads/parking/airport-terminal_portrait_960x1200.jpg", "caption": "Keys at the *terminal*", "say": "Meet and Greet takes your keys at the terminal."},
+  {"seconds": 2.4, "src": "backgrounds/flight/pexels-735236.jpg", "caption": "Which one have *you* done?", "say": "Which one have you done? One, two or three?"},
+  {"seconds": 2.4, "src": "backgrounds/flight/pexels-1973183.jpg", "caption": "Don't let them cost *time*", "say": "Three mistakes. Don't let them cost your family time."}
+ ]
+}

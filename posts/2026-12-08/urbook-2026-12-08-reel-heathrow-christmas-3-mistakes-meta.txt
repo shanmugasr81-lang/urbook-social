@@ -1,0 +1,21 @@
+voice: bm_daniel
+music: audio/06-acoustic-roadtrip.m4a (seq 6 – not in the last 8 posts, last logged never/over 12 posts ago; fits family; previous reel bf_alice + lounge-evening – new pair, lesson 0c265629 + SOCIAL-PROCESS.md)
+spec: reels/specs/parking-heathrow-christmas-3-mistakes.json
+plan: daily plan 12-08 (lesson 92a1c046) · Family logistics · "Christmas at Heathrow: 3 mistakes that cost your family an hour." – "an hour" dropped (cannot be proven) → "cost your family time"
+hook: Christmas at Heathrow: three mistakes that cost your family time. (spoken; hookscore 93.8 STRONG, top of 8) · on screen "Christmas at Heathrow: 3 mistakes"
+hook formula: Save + date / numbered list (I-20261206-3) + problem→fix per mistake (6b6f99f8) · loop: last line "Three mistakes. Don't let them cost your family time."
+learned from: I-20261206-3 (SAVE + DATE, 'Which one have you done? 1, 2 or 3') · lessons: 92a1c046, 62e29c12, 1e7549f2, eadfd59e, c2977f01, f0cfe3bb, ba534efd, df73f890, 21b0ac09, 42db4795, 5cb2372f, 0c265629, 385d0be8, e33f3ab2, c1eb61ce, 12f8d712, 5937f150, 3141d292
+facts used: BRAND FACTS – Heathrow T2–T5; Meet & Greet = keys handed to an attendant at the terminal, walk straight in, no shuttle wait; no hidden fees, vetted providers, secure payment
+challenge: none (Tuesday – challenge + draw only Thu/Sat, lesson 92a1c046)
+reply prompt: Which one have you done – 1, 2 or 3? 👇
+offer: URFIRST10 £10 / WELCOMEUR 10% first booking · seasonal: none live (discount table has no limited offer, read 8 Dec 2026)
+news: none (plan family-logistics reel; no figures used)
+photos (closest match – parking/airport pool all used within 28 days; least recently used, cover differs from 7 Dec): airport/pexels-13716228 (cover), flight/pexels-18090300, airport/pexels-1381416, parking/pexels-17051849, flight/pexels-33976726, parking/pexels-19184902, ads/parking/airport-terminal_portrait_960x1200, flight/pexels-735236, flight/pexels-1973183 – no faces (tiny far figures only), no readable plates, no aircraft in frame 1
+video: none (parking/videos has no clips)
+storyboard: PASS · 9 beats · 27.9 s · -14.3 LUFS (first render)
+caption: caption.py REVIEW (WARN: link in caption – kept per lesson e33f3ab2) · search terms 2/2 · detect human score 78.1 PASS
+compliance: PASS
+AI label: synthetic voice -> IG isAiGenerated true, TikTok isAigc true, YouTube isAiGeneratedContent true
+youtube title: Christmas at Heathrow: 3 family mistakes that cost you time
+tiktok title: Christmas at Heathrow: 3 mistakes that cost your family time
+status: waiting for Shan's APPROVE (traceId social-20261208-0748)
