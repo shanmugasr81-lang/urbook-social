@@ -1,0 +1,63 @@
+{
+ "name": "holiday-uk-oxford-cotswolds-day",
+ "voice": "bf_emma",
+ "speed": 1.05,
+ "music": "audio/soft-travel.m4a",
+ "offer": "first",
+ "end": {
+  "title": "Oxford & the Cotswolds – Day Tour",
+  "line": "Transport included · private or group",
+  "cta": "Book at urbooktravel.com"
+ },
+ "scenes": [
+  {
+   "seconds": 2.6,
+   "src": "d09-village-lane.jpg",
+   "hook": "*Cotswolds* + Oxford in 1 day",
+   "say": "Nobody tells you the Cotswolds and Oxford fit in one day from London.",
+   "caption": " "
+  },
+  {
+   "seconds": 2.6,
+   "src": "d09-london-westminster.jpg",
+   "caption": "Picked up in *London*",
+   "say": "Picked up in London, at a station or an airport."
+  },
+  {
+   "seconds": 2.6,
+   "src": "d09-minibus.jpg",
+   "caption": "Car, minibus or *coach*",
+   "say": "A car, minibus or coach, sized to your group."
+  },
+  {
+   "seconds": 2.6,
+   "src": "d09-village-cottages.jpg",
+   "caption": "*Cotswold* stone villages",
+   "say": "First, Bibury. Then Bourton-on-the-Water."
+  },
+  {
+   "seconds": 2.6,
+   "src": "d09-oxford-radcliffe.jpg",
+   "caption": "Then *Oxford*",
+   "say": "Then Oxford, and the Radcliffe Camera."
+  },
+  {
+   "seconds": 2.6,
+   "src": "d09-oxford-spire.jpg",
+   "caption": "Time to *explore*",
+   "say": "With time to explore before the drive back."
+  },
+  {
+   "seconds": 2.6,
+   "src": "d09-oxford-quads.jpg",
+   "caption": "No train. No *timetable*.",
+   "say": "No train to catch. No timetable to chase."
+  },
+  {
+   "seconds": 2.6,
+   "src": "d09-village-lane.jpg",
+   "caption": "So yes – it fits in *1 day*",
+   "say": "So yes. The Cotswolds and Oxford really fit in one day."
+  }
+ ]
+}
