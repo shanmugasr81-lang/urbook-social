@@ -1,0 +1,22 @@
+{
+ "name": "holiday-europe-5-road-trips",
+ "voice": "bf_isabella",
+ "speed": 1.05,
+ "music": "audio/10-city-pulse.m4a",
+ "offer": "first",
+ "end": {
+  "title": "Europe road trips from the UK",
+  "line": "3 to 7 days · road transport included",
+  "cta": "Book at urbooktravel.com"
+ },
+ "scenes": [
+  {"seconds": 2.6, "src": "d10-road-hotel.jpg", "hook": "Europe, no *flight* needed", "say": "You don't need a flight for Paris, Prague or Spain.", "caption": " "},
+  {"seconds": 2.6, "src": "d10-road-pass.jpg", "caption": "Picked up in the *UK*", "say": "Picked up in the UK. By road."},
+  {"seconds": 2.6, "src": "d10-paris-eiffel.jpg", "caption": "1. *Paris* · 3 days", "say": "One. Paris and Versailles. Three days."},
+  {"seconds": 2.6, "src": "d10-bruges-canal.jpg", "caption": "2. *Bruges* · 3 days", "say": "Two. Bruges to Amsterdam. Three days."},
+  {"seconds": 2.6, "src": "d10-rothenburg.jpg", "caption": "3. *Rothenburg* · 4 days", "say": "Three. Rothenburg and the Rhine. Four days."},
+  {"seconds": 2.6, "src": "d10-prague-bridge.jpg", "caption": "4. *Prague* · 5 days", "say": "Four. Prague and Dresden. Five days."},
+  {"seconds": 2.6, "src": "d10-san-sebastian.jpg", "caption": "5. *Spain* · 7 days", "say": "Five. San Sebastián to Barcelona. Seven days.", "spoken": "Five. San Sebastian to Barcelona. Seven days."},
+  {"seconds": 2.6, "src": "d10-road-hotel.jpg", "caption": "Which one *first*? 1–5", "say": "So no, you don't need a flight. Which one first?"}
+ ]
+}

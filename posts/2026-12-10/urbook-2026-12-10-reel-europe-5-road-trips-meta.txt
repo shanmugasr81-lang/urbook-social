@@ -1,0 +1,23 @@
+voice: bf_isabella
+music: audio/10-city-pulse.m4a (not in the last 8 posts, last used 21 Nov 2026; fits Cities/Europe per SOCIAL-PROCESS.md; previous reel bf_emma + soft-travel – new pair, lesson 0c265629)
+spec: reels/specs/holiday-europe-5-road-trips.json
+plan: daily plan 12-10 (lesson 92a1c046) · Holiday dream · "5 Europe road trips from the UK. You don't need a flight." – plan said Carousel; REEL PROCESS in the prompt (no carousels) wins → reel
+hook: You don't need a flight for Paris, Prague or Spain. (spoken; hookscore 80.8 STRONG; 'Nobody tells you' 84.4 skipped – used 5 + 9 Dec) · on screen "Europe, no flight needed"
+hook formula: list of 5 numbered trips + cold open on a moving road (I-20261209-3) · loop: "So no, you don't need a flight. Which one first?"
+learned from: I-20261209-3 (COLD OPEN, notes.md › Swiss mountain-railway) + I-20261209-1 ask 'Which stop first? 1–5' · lessons: 92a1c046, 62e29c12, 1e7549f2, eadfd59e, c2977f01, df73f890, e46d9b09, 21b0ac09, 42db4795, 5cb2372f, 0c265629, 385d0be8, e33f3ab2, 12f8d712, 61a39d96, 770e270d, 3141d292, 20dc0570, cbc61421
+facts used: Holidays rows read 10 Dec 2026 (active): France – Paris and Versailles 3 Day; Belgium and the Netherlands 3 Day (Bruges, Brussels, Amsterdam); Germany – Rhine, Heidelberg and Rothenburg 4 Day; Czechia – Prague and Dresden 5 Day; Spain – San Sebastian, Madrid and Barcelona 7 Day – all "Return road transport from your pick-up point by car, minibus or coach (sized to your group)"; Channel ferry excluded unless added at checkout (so not claimed); flights excluded; private or group; not guided
+price: none shown (not checked on the live site today)
+challenge: What year did the Eiffel Tower open? · answer: 1889 · source: toureiffel.paris (130 years 1889–2019), britannica.com Eiffel Tower, history.com 'Eiffel Tower opens' 31 Mar 1889 (search results 10 Dec 2026)
+last challenge's answer: Terminal 1 (5 Dec)
+reply prompt: Which one first? 1 to 5 👇
+offer: URFIRST10 £10 / WELCOMEUR 10% first booking · seasonal: none live (discount table has no limited offer, read 10 Dec 2026)
+news: none – no verified Channel/Europe road-travel item from the last 14 days in search (only 2023/2025 items); WebFetch not in session
+photos (all never used before): backgrounds/holiday/packages/europe-your-way.jpg (cover + loop – Alpine road, captioned generically "Europe"), europe-paris.jpg, europe-benelux.jpg (crop leaves out a hooded figure at bottom right), europe-germany.jpg (Rothenburg – captioned Rothenburg), europe-prague.jpg, europe-spain.jpg (San Sebastián bay) – portrait crops render-only in remotion/public; europe-austria/italy/switzerland skipped (used 3 Dec)
+video: none (no Europe clips in videos.json)
+storyboard: PASS · 8 beats · 26.3 s · -14.1 LUFS (renders: 1 WARN 2-line captions → shortened; 2 PASS but "The Rhine" over a Rothenburg photo → recaptioned; 3 end card "transport included" → "road transport included")
+caption: caption.py REVIEW (WARN link kept per e33f3ab2; WARN 3 asks = challenge + reply + link) · search term 1/1 · detect human score 62.5 REVIEW
+compliance: PASS
+AI label: synthetic voice -> IG isAiGenerated true, TikTok isAigc true, YouTube isAiGeneratedContent true
+youtube title: 5 Europe road trips from the UK – Paris to Barcelona, no flight
+tiktok title: 5 Europe road trips from the UK – no flight needed
+status: waiting for Shan's APPROVE (traceId social-20261210-0749)
