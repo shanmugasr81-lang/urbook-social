@@ -1,0 +1,23 @@
+voice: bf_alice
+music: audio/airport-calm.m4a (not in the last 8 posts, last used 1 Dec 2026 – lesson 0c265629; Meet & Greet bed per parking/reels/INSTRUCTIONS.md; previous reel bf_isabella + 10-city-pulse – new pair)
+spec: reels/specs/parking-heathrow-meet-greet-no-shuttle.json
+plan: daily plan 12-11 (lesson 92a1c046) · Heathrow hacks · "Stop waiting for shuttles at Heathrow. Meet & Greet takes your keys at the terminal."
+history checked (G41): Meet & Greet reel 28 Nov (4am taxi, time + pain hook) – today is a new angle (shuttle wait → keys at the terminal), new spec, not a repeat
+hook: Stop waiting for shuttles at Heathrow. (spoken; hookscore 80.2 STRONG, plan hook; top of 8 was 81.4 'Nobody tells you Heathrow parking can skip the shuttle' – not used, 'Nobody tells you' ran 5 + 9 Dec) · on screen "Still waiting for the shuttle?" (5 words)
+hook formula: The Objection (plan) + PROBLEM → FIX (6b6f99f8) · loop: last line "So stop waiting for shuttles at Heathrow."
+learned from: none fits – newest learn-social note (I-20261209-*) is for the 10 Dec Europe reel; parking notes.md files hold no formulas yet · lessons: 92a1c046, 62e29c12, 1e7549f2, eadfd59e, c2977f01, 6b6f99f8, df73f890, 21b0ac09, 42db4795, 5cb2372f, 0c265629, 385d0be8, e33f3ab2, 12f8d712, 706f25e1, 3141d292, 6248e65b
+facts used: BRAND FACTS Meet & Greet (keys to an attendant at the terminal, walk straight in, no shuttle wait); parking/reels/INSTRUCTIONS.md (car waiting when you land); Cancellation Cover – cancel online up to 24 h before drop-off, refund of booking price, Cover fee not refunded (lesson 706f25e1)
+price: none shown (live site not checked today)
+challenge: none (Friday – challenge + draw only Thu/Sat, lesson 92a1c046)
+reply prompt: Shuttle or Meet & Greet – which are you? 👇
+offer: URFIRST10 £10 / WELCOMEUR 10% first booking · seasonal: none live (discount table has no limited offer, read 11 Dec 2026)
+news: none (plan reel)
+photos (closest match – parking/airport pool all used within 28 days): backgrounds/parking/pexels-16896042.jpg (never used – cover + loop; plates blurred and person cropped out in a render-only copy, repo file unchanged), ads/parking/parking-underground-bright_portrait (never used), ads/parking/parking-multistorey_portrait (never used – plates blurred render-only), ads/parking/parking-airport-carpark-aerial_square (28 Nov), backgrounds/airport/pexels-1381416 (8 Dec), backgrounds/airport/pexels-13716228 (8 Dec), backgrounds/airport/pexels-2833379 (7 Dec), backgrounds/flight/pexels-735236 (8 Dec) – no faces, no readable plates, no aircraft in frame 1
+video: none (parking/videos has no clips)
+storyboard: PASS · 9 beats · 26.8 s · -14.3 LUFS (render 1 WARN 2-line captions beats 3 + 9 → shortened; render 2 PASS but beats 5/6 and 4/8 repeated the same photo → swapped)
+caption: caption.py REVIEW (WARN link in caption – kept per lesson e33f3ab2) · search terms 2/2 · detect human score 66.4 REVIEW
+compliance: PASS
+AI label: synthetic voice -> IG isAiGenerated true, TikTok isAigc true, YouTube isAiGeneratedContent true
+youtube title: Heathrow Meet and Greet: stop waiting for shuttles – keys at the terminal
+tiktok title: Stop waiting for shuttles at Heathrow – Meet & Greet takes your keys at the terminal
+status: waiting for Shan's APPROVE (traceId social-20261211-0749)

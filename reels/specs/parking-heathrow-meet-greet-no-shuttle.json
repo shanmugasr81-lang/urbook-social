@@ -1,0 +1,72 @@
+{
+ "name": "parking-heathrow-meet-greet-no-shuttle",
+ "voice": "bf_alice",
+ "speed": 1.0,
+ "music": "audio/airport-calm.m4a",
+ "offer": {
+  "chip": "£10 off your first booking · URFIRST10",
+  "end": "First booking? URFIRST10 = £10 off or WELCOMEUR = 10% off · one code per booking"
+ },
+ "end": {
+  "title": "Heathrow Meet & Greet",
+  "line": "Hand over your keys at the terminal",
+  "cta": "Book at urbooktravel.com"
+ },
+ "scenes": [
+  {
+   "seconds": 2.4,
+   "src": "/tmp/run/media/pexels-16896042-night-portrait.jpg",
+   "hook": "Still waiting for the *shuttle*?",
+   "say": "Stop waiting for shuttles at Heathrow.",
+   "caption": " "
+  },
+  {
+   "seconds": 2.2,
+   "src": "ads/parking/parking-underground-bright_portrait_960x1200.jpg",
+   "caption": "Park, then wait for the *bus*",
+   "say": "Park the car, then wait for the bus."
+  },
+  {
+   "seconds": 2.2,
+   "src": "/tmp/run/media/parking-multistorey-plates-blurred.jpg",
+   "caption": "Cases *and* kids",
+   "say": "With the cases. And the kids."
+  },
+  {
+   "seconds": 2.4,
+   "src": "ads/parking/parking-airport-carpark-aerial_square_1200x1200.jpg",
+   "caption": "Or try *Meet & Greet*",
+   "say": "Or try Meet and Greet."
+  },
+  {
+   "seconds": 2.4,
+   "src": "backgrounds/airport/pexels-1381416.jpg",
+   "caption": "Drive to the *terminal*",
+   "say": "Drive straight to the terminal."
+  },
+  {
+   "seconds": 2.6,
+   "src": "backgrounds/airport/pexels-13716228.jpg",
+   "caption": "A driver takes your *keys*",
+   "say": "A driver meets you there and takes your keys."
+  },
+  {
+   "seconds": 2.4,
+   "src": "backgrounds/airport/pexels-2833379.jpg",
+   "caption": "Walk *straight in*",
+   "say": "You walk straight in. No shuttle wait."
+  },
+  {
+   "seconds": 2.6,
+   "src": "backgrounds/flight/pexels-735236.jpg",
+   "caption": "Land – your car is *waiting*",
+   "say": "When you land, your car is waiting for you."
+  },
+  {
+   "seconds": 2.4,
+   "src": "/tmp/run/media/pexels-16896042-night-portrait.jpg",
+   "caption": "No more *shuttles*",
+   "say": "So stop waiting for shuttles at Heathrow."
+  }
+ ]
+}
