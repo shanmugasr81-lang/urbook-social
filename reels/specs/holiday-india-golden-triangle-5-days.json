@@ -1,0 +1,60 @@
+{
+ "name": "holiday-india-golden-triangle-5-days",
+ "voice": "bm_lewis",
+ "speed": 1.0,
+ "music": "audio/08-spice-route.m4a",
+ "offer": {
+  "chip": "£10 off your first booking · URFIRST10",
+  "end": "First booking? URFIRST10 = £10 off or WELCOMEUR = 10% off · one code per booking"
+ },
+ "end": {
+  "title": "India Golden Triangle – 5 days",
+  "line": "Delhi · Agra · Jaipur",
+  "cta": "Book at urbooktravel.com"
+ },
+ "scenes": [
+  {
+   "seconds": 2.6,
+   "src": "/tmp/run/media/taj-full.jpg",
+   "hook": "India needs *3 weeks*?",
+   "say": "Stop thinking India needs three weeks.",
+   "caption": " "
+  },
+  {
+   "seconds": 2.6,
+   "src": "/tmp/run/media/amber-right.jpg",
+   "caption": "Try *5* days",
+   "say": "Try five days. Delhi, Agra and Jaipur."
+  },
+  {
+   "seconds": 2.8,
+   "src": "/tmp/run/media/taj-dome.jpg",
+   "caption": "Day 3 · *Taj Mahal* sunrise",
+   "say": "Day three. Sunrise at the Taj Mahal."
+  },
+  {
+   "seconds": 2.8,
+   "src": "/tmp/run/media/amber-centre.jpg",
+   "caption": "Day 4 · *Amber* Fort",
+   "say": "Day four. Jaipur's hilltop Amber Fort."
+  },
+  {
+   "seconds": 2.6,
+   "src": "/tmp/run/media/taj-pool.jpg",
+   "caption": "Your own *driver*",
+   "say": "A private car and driver the whole way."
+  },
+  {
+   "seconds": 2.4,
+   "src": "/tmp/run/media/amber-left.jpg",
+   "caption": "Breakfast *every* day",
+   "say": "Hotels and breakfast included."
+  },
+  {
+   "seconds": 2.6,
+   "src": "/tmp/run/media/taj-full.jpg",
+   "caption": "Still *3 weeks*?",
+   "say": "So, still think India needs three weeks?"
+  }
+ ]
+}

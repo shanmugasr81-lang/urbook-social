@@ -1,0 +1,24 @@
+voice: bm_lewis
+music: audio/08-spice-route.m4a (not in the last 8 posts, last used 3 Dec 2026; India bed per SOCIAL-PROCESS.md; previous reel bf_alice + airport-calm – new pair, lesson 0c265629)
+spec: reels/specs/holiday-india-golden-triangle-5-days.json
+plan: daily plan 12-12 (lesson 92a1c046) · Holiday dream · "Stop thinking India needs 3 weeks. Taj Mahal on day 2, home in 5." – adapted: live 5-day package has the Taj Mahal on DAY 3 (day 2 = drive to Agra) and flights are not included, so no "Taj on day 2" and no "home in 5"
+history checked (G41): India Golden Triangle photo used 3 Dec (trust reel); no Golden Triangle 5-day reel before – new spec, not a repeat
+hook: Stop thinking India needs three weeks. (spoken; hookscore 83.2 STRONG, plan hook; 8 scored, top 84.4 'Nobody tells you India works in 5 days' skipped – 'Nobody tells you' ran 5 + 9 Dec) · on screen "India needs 3 weeks?"
+hook formula: The Objection (plan) + day-by-day reveal · loop: last line "So, still think India needs three weeks?"
+learned from: I-20261211-1 (REFERENCE holiday/reels/instagram/notes.md › 'Is it beautiful? Let me show you' – one question then fast proof by stop) + challenge idea · lessons: 92a1c046, 62e29c12, 1e7549f2, eadfd59e, c2977f01, df73f890, e46d9b09, 21b0ac09, 42db4795, 0c265629, 385d0be8, e33f3ab2, 12f8d712, 61a39d96, 770e270d, 20dc0570
+facts used: Holidays row (active) "North India Golden Triangle – Delhi, Agra and Jaipur" 5 days/4 nights, read 12 Dec 2026: day 1 Delhi, day 2 drive to Agra, day 3 Taj Mahal sunrise + Agra Fort + Fatehpur Sikri, day 4 Jaipur Amber Fort/Hawa Mahal/City Palace, day 5 back to Delhi; private AC car with driver, hotels twin sharing, daily breakfast; flights excluded; not guided (20dc0570)
+price: none shown (not checked on the live site today)
+challenge: Which Indian city is the Taj Mahal in? · answer: Agra · source: whc.unesco.org/en/list/252 (Taj Mahal, Agra), asi.nic.in/pages/WorldHeritageAgra, agra.nic.in/tourist-place/tajmahal (search 12 Dec 2026)
+last challenge's answer: 1889 (10 Dec)
+reply prompt: Which stop first – Delhi, Agra or Jaipur? 👇
+offer: URFIRST10 £10 / WELCOMEUR 10% first booking · seasonal: none live (discount table has no limited offer, read 12 Dec 2026)
+news: none (plan reel)
+photos (closest match – library has only 2 Golden Triangle photos): backgrounds/holiday/packages/india-golden-triangle.jpg (Taj Mahal – 3 portrait crops, used 3 Dec) + backgrounds/holiday/packages/india-north-tigers.jpg (Amber Fort, Jaipur – 3 portrait crops, never used) – render-only crops, repo files unchanged; tiny distant figures only, no faces. Need: Delhi + Agra Fort + Hawa Mahal photos for future India reels
+video: none (no India clips in videos.json)
+storyboard: PASS · 7 beats · 23.3 s · -13.7 LUFS (render 1 FAIL loudness -15.8 → +1.1 dB gain with limiter, re-checked PASS)
+caption: caption.py REVIEW (WARN link kept per e33f3ab2; WARN 2 asks = challenge + link)
+compliance: PASS
+AI label: synthetic voice -> IG isAiGenerated true, TikTok isAigc true, YouTube isAiGeneratedContent true
+youtube title: India in 5 days: Delhi, Agra and Jaipur – Taj Mahal sunrise on day 3
+tiktok title: Think India needs 3 weeks? Delhi, Agra and Jaipur in 5 days
+status: waiting for Shan's APPROVE (traceId social-20261212-0749)
