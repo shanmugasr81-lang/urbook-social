@@ -1,0 +1,23 @@
+voice: bm_daniel
+music: audio/sunrise-journey.m4a (not in the last 8 posts, not in the last 10 audio rows – lesson 0c265629; previous reel bm_lewis + 08-spice-route – new pair)
+spec: reels/specs/trust-after-you-press-pay.json
+plan: daily plan 12-13 (lesson 92a1c046) · Trust · "Stop worrying after you press Pay. 4 things that happen next."
+history checked (G41): trust reels 3 Dec (who runs your tour – holidays) – today is a new angle (after-payment steps, Heathrow parking); plan 12-24 'things you can do yourself' kept separate (no self-service changes used today)
+hook: Paid for your Heathrow parking, and now you're worried? Don't be. (spoken; hookscore 93.8 STRONG, top of 8; plan hook 'Stop worrying after you press Pay…' 84.4) · on screen "Just paid? Don't worry." (4 words)
+hook formula: The Objection (plan) + numbered list · loop: last line "So, paid for your Heathrow parking? Don't worry."
+learned from: none fits – newest learn-social note (I-20261211-*) is for the 12 Dec India reel; parking notes.md hold no formula for a trust list · lessons: 92a1c046, 62e29c12, 1e7549f2, eadfd59e, c2977f01, df73f890, 21b0ac09, 42db4795, 5cb2372f, 0c265629, 385d0be8, e33f3ab2, 12f8d712, 706f25e1, 0063e1e9
+facts used: urbooktravel.com FAQ (src/public/custom-elements/ezy-faq.js, Urbook-main main cb146ae): emails sent instantly at booking + payment confirmation email from the payment gateway; Find my booking = view, print, resend confirmation; confirmation says how drop-off works (call ahead or drive in); Cancellation Cover – cancel online up to 24 h before drop-off, refund of booking price, Cover fee not refunded (lesson 706f25e1)
+price: none shown
+challenge: none (Sunday – challenge + draw only Thu/Sat, lesson 92a1c046)
+reply prompt: Which one did you not know? 1, 2, 3 or 4 👇
+offer: URFIRST10 £10 / WELCOMEUR 10% first booking · seasonal: none live (discount table has no limited offer, read 13 Dec 2026)
+news: none (plan reel)
+photos (closest match – parking/airport pool all used within 28 days; least recently used): parking/pexels-15216662 (cover + hook, 7 Dec; plates blurred in a render-only copy, repo file unchanged), parking/pexels-18344080 (4 Dec), parking/pexels-17580917 (7 Dec), airport/pexels-2833379 (11 Dec), ads/parking/parking-airport-carpark-aerial_portrait (7 Dec), flight/pexels-1973183 (8 Dec), airport/pexels-1381416 (11 Dec – one tiny distant figure, no face), flight/pexels-33976726 (8 Dec), flight/pexels-735236 (11 Dec) – no faces, no readable plates, no aircraft close-up
+video: none (parking/videos has no clips)
+storyboard: PASS · 9 beats · 30.6 s · -14.2 LUFS (render 1 WARN 33.9 s + slow beats 4/5/7 + 2-line caption → lines shortened, beat 7 split; render 2 PASS; beat 2 face boxes = known false positive on 18344080, no person in frame)
+caption: caption.py REVIEW (WARN link kept per lesson e33f3ab2; WARN 2 asks = reply prompt + link) · search terms 2/2 · detect human score 69.3 REVIEW
+compliance: PASS
+AI label: synthetic voice -> IG isAiGenerated true, TikTok isAigc true, YouTube isAiGeneratedContent true
+youtube title: Heathrow parking: 4 things that happen after you press Pay
+tiktok title: Paid for Heathrow parking? 4 things that happen after you press Pay
+status: waiting for Shan's APPROVE (traceId social-20261213-0749)

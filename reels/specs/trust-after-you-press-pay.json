@@ -1,0 +1,72 @@
+{
+ "name": "trust-after-you-press-pay",
+ "voice": "bm_daniel",
+ "speed": 1.0,
+ "music": "audio/sunrise-journey.m4a",
+ "offer": {
+  "chip": "£10 off your first booking · URFIRST10",
+  "end": "First booking? URFIRST10 = £10 off or WELCOMEUR = 10% off · one code per booking"
+ },
+ "end": {
+  "title": "Heathrow parking",
+  "line": "Confirmation sent straight away",
+  "cta": "Book at urbooktravel.com"
+ },
+ "scenes": [
+  {
+   "seconds": 2.6,
+   "src": "/tmp/run/media-15216662-plates-blurred.jpg",
+   "hook": "Just paid? Don't *worry*.",
+   "say": "Paid for your Heathrow parking, and now you're worried? Don't be.",
+   "caption": " "
+  },
+  {
+   "seconds": 2.4,
+   "src": "backgrounds/parking/pexels-18344080.jpg",
+   "caption": "1. Your *confirmation* email",
+   "say": "One. Your confirmation email is sent straight away."
+  },
+  {
+   "seconds": 2.2,
+   "src": "backgrounds/parking/pexels-17580917.jpg",
+   "caption": "Plus a *payment* email",
+   "say": "Plus a payment confirmation from the payment gateway."
+  },
+  {
+   "seconds": 2.6,
+   "src": "backgrounds/airport/pexels-2833379.jpg",
+   "caption": "2. How *drop-off* works",
+   "say": "Two. It shows how drop-off works."
+  },
+  {
+   "seconds": 2.6,
+   "src": "ads/parking/parking-airport-carpark-aerial_portrait_960x1200.jpg",
+   "caption": "3. Lost it? *Find my booking*",
+   "say": "Three. Lost it? Resend it any time in Find my booking."
+  },
+  {
+   "seconds": 2.2,
+   "src": "backgrounds/flight/pexels-1973183.jpg",
+   "caption": "4. Plans *change*?",
+   "say": "Four. Plans change?"
+  },
+  {
+   "seconds": 2.4,
+   "src": "backgrounds/airport/pexels-1381416.jpg",
+   "caption": "Add Cancellation *Cover*",
+   "say": "Add Cancellation Cover,"
+  },
+  {
+   "seconds": 2.6,
+   "src": "backgrounds/flight/pexels-33976726.jpg",
+   "caption": "Cancel up to *24h* before",
+   "say": "and cancel online up to 24 hours before drop-off."
+  },
+  {
+   "seconds": 2.4,
+   "src": "backgrounds/flight/pexels-735236.jpg",
+   "caption": "So don't *worry*",
+   "say": "So, paid for your Heathrow parking? Don't worry."
+  }
+ ]
+}
