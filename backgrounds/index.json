@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-11",
- "note": "Background photos for social posts. All checked: no recognisable faces, no readable number plates, no other company's logo as the subject. Pick by category; rotate via Wix SocialMediaLog. | 11 Nov 2026 (Shan): backgrounds/holiday/packages/ = the hero photo of every live holiday package (54, UK/Europe/India/Nepal/Sri Lanka); each item links its branded ad image (ads/holidays/branded/) – use for Thursday holiday reels and as the closing card.",
+ "updated": "2026-12-14",
+ "note": "Background photos for social posts. All checked: no recognisable faces, no readable number plates, no other company's logo as the subject. Pick by category; rotate via Wix SocialMediaLog. | 11 Nov 2026 (Shan): backgrounds/holiday/packages/ = the hero photo of every live holiday package (54, UK/Europe/India/Nepal/Sri Lanka); each item links its branded ad image (ads/holidays/branded/) – use for Thursday holiday reels and as the closing card. | 14 Dec 2026: holiday/photos/vietnam/ = 12 partner photos from Asiaplus Tours (Vietnam), for their tours only; not owner media.",
  "items": [
   {
    "file": "backgrounds/airport/pexels-13716228.jpg",
@@ -1998,6 +1998,138 @@
    "downloadUrl": "https://images.unsplash.com/photo-1553607056-7453654edf15?fm=jpg&q=80&w=1600&fit=max",
    "licence": "Unsplash Licence (free commercial use, no attribution needed)",
    "faces": false
+  },
+  {
+   "file": "holiday/photos/vietnam/vietnam-hoi-an-lantern-boats.jpg",
+   "category": "holiday",
+   "region": "Vietnam",
+   "subject": "Hoi An old town and lantern boats on the Thu Bon river at dusk",
+   "package": "Classic Vietnam – 12 days",
+   "source": "Asiaplus Tours (partner) – Google Drive folder shared by email 14 Dec 2026",
+   "licence": "Supplied by Asiaplus Tours to promote their Vietnam tours on urbook",
+   "faces": false,
+   "partner": "Asiaplus Tours"
+  },
+  {
+   "file": "holiday/photos/vietnam/vietnam-lan-ha-bay-cruise.jpg",
+   "category": "holiday",
+   "region": "Vietnam",
+   "subject": "Lan Ha Bay (Quang Ninh) – cruise boat among limestone islands",
+   "package": "Classic Vietnam – 12 days",
+   "source": "Asiaplus Tours (partner) – Google Drive folder shared by email 14 Dec 2026",
+   "licence": "Supplied by Asiaplus Tours to promote their Vietnam tours on urbook",
+   "faces": false,
+   "partner": "Asiaplus Tours"
+  },
+  {
+   "file": "holiday/photos/vietnam/vietnam-lan-ha-bay-aerial.jpg",
+   "category": "holiday",
+   "region": "Vietnam",
+   "subject": "Lan Ha Bay from the air – islands, beaches and a cruise ship",
+   "package": "Hanoi, Lan Ha Bay and Sapa – 7 days",
+   "source": "Asiaplus Tours (partner) – Google Drive folder shared by email 14 Dec 2026",
+   "licence": "Supplied by Asiaplus Tours to promote their Vietnam tours on urbook",
+   "faces": false,
+   "partner": "Asiaplus Tours"
+  },
+  {
+   "file": "holiday/photos/vietnam/vietnam-hanoi-the-huc-bridge.jpg",
+   "category": "holiday",
+   "region": "Vietnam",
+   "subject": "The Huc red bridge on Hoan Kiem Lake, Hanoi",
+   "package": "Northern Vietnam – 10 days",
+   "source": "Asiaplus Tours (partner) – Google Drive folder shared by email 14 Dec 2026",
+   "licence": "Supplied by Asiaplus Tours to promote their Vietnam tours on urbook",
+   "faces": false,
+   "partner": "Asiaplus Tours"
+  },
+  {
+   "file": "holiday/photos/vietnam/vietnam-hanoi-ho-chi-minh-mausoleum.jpg",
+   "category": "holiday",
+   "region": "Vietnam",
+   "subject": "Ho Chi Minh Mausoleum and Ba Dinh Square, Hanoi",
+   "package": "Hanoi, Lan Ha Bay and Sapa – 7 days",
+   "source": "Asiaplus Tours (partner) – Google Drive folder shared by email 14 Dec 2026",
+   "licence": "Supplied by Asiaplus Tours to promote their Vietnam tours on urbook",
+   "faces": false,
+   "partner": "Asiaplus Tours"
+  },
+  {
+   "file": "holiday/photos/vietnam/vietnam-halong-bay-sunny.jpg",
+   "category": "holiday",
+   "region": "Vietnam",
+   "subject": "Halong Bay on a sunny day from a viewpoint",
+   "package": "Northern Vietnam – 10 days",
+   "source": "Asiaplus Tours (partner) – Google Drive folder shared by email 14 Dec 2026",
+   "licence": "Supplied by Asiaplus Tours to promote their Vietnam tours on urbook",
+   "faces": false,
+   "partner": "Asiaplus Tours"
+  },
+  {
+   "file": "holiday/photos/vietnam/vietnam-halong-bay-sunset.jpg",
+   "category": "holiday",
+   "region": "Vietnam",
+   "subject": "Halong Bay at sunset from the air",
+   "package": "Essential Vietnam – 8 days",
+   "source": "Asiaplus Tours (partner) – Google Drive folder shared by email 14 Dec 2026",
+   "licence": "Supplied by Asiaplus Tours to promote their Vietnam tours on urbook",
+   "faces": false,
+   "partner": "Asiaplus Tours"
+  },
+  {
+   "file": "holiday/photos/vietnam/vietnam-mekong-delta-river.jpg",
+   "category": "holiday",
+   "region": "Vietnam",
+   "subject": "Mekong Delta river and stilt houses at sunset",
+   "package": "Essential Vietnam – 8 days",
+   "source": "Asiaplus Tours (partner) – Google Drive folder shared by email 14 Dec 2026",
+   "licence": "Supplied by Asiaplus Tours to promote their Vietnam tours on urbook",
+   "faces": false,
+   "partner": "Asiaplus Tours"
+  },
+  {
+   "file": "holiday/photos/vietnam/vietnam-ninh-binh-mua-cave.jpg",
+   "category": "holiday",
+   "region": "Vietnam",
+   "subject": "Mua Cave viewpoint stairs and pagoda over Ninh Binh rice fields",
+   "package": "Northern Vietnam – 10 days",
+   "source": "Asiaplus Tours (partner) – Google Drive folder shared by email 14 Dec 2026",
+   "licence": "Supplied by Asiaplus Tours to promote their Vietnam tours on urbook",
+   "faces": false,
+   "partner": "Asiaplus Tours"
+  },
+  {
+   "file": "holiday/photos/vietnam/vietnam-sapa-fansipan-summit.jpg",
+   "category": "holiday",
+   "region": "Vietnam",
+   "subject": "Fansipan summit (3,143 m) above the clouds at sunrise, Sapa",
+   "package": "Hanoi, Lan Ha Bay and Sapa – 7 days",
+   "source": "Asiaplus Tours (partner) – Google Drive folder shared by email 14 Dec 2026",
+   "licence": "Supplied by Asiaplus Tours to promote their Vietnam tours on urbook",
+   "faces": false,
+   "partner": "Asiaplus Tours"
+  },
+  {
+   "file": "holiday/photos/vietnam/vietnam-saigon-skyline.jpg",
+   "category": "holiday",
+   "region": "Vietnam",
+   "subject": "Ho Chi Minh City (Saigon) skyline across the river at dusk",
+   "package": "Essential Vietnam – 8 days",
+   "source": "Asiaplus Tours (partner) – Google Drive folder shared by email 14 Dec 2026",
+   "licence": "Supplied by Asiaplus Tours to promote their Vietnam tours on urbook",
+   "faces": false,
+   "partner": "Asiaplus Tours"
+  },
+  {
+   "file": "holiday/photos/vietnam/vietnam-hoi-an-thu-bon-river.jpg",
+   "category": "holiday",
+   "region": "Vietnam",
+   "subject": "Hoi An old town and the Thu Bon river from the air",
+   "package": "Essential Vietnam – 8 days",
+   "source": "Asiaplus Tours (partner) – Google Drive folder shared by email 14 Dec 2026",
+   "licence": "Supplied by Asiaplus Tours to promote their Vietnam tours on urbook",
+   "faces": false,
+   "partner": "Asiaplus Tours"
   }
  ]
 }
