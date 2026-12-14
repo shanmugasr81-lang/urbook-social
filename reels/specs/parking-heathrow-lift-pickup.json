@@ -1,0 +1,80 @@
+{
+ "name": "parking-heathrow-lift-pickup",
+ "voice": "bf_alice",
+ "speed": 1.0,
+ "music": "audio/09-island-breeze.m4a",
+ "offer": {
+  "chip": "£10 off your first booking · URFIRST10",
+  "end": "First booking? URFIRST10 = £10 off or WELCOMEUR = 10% off · one code per booking"
+ },
+ "end": {
+  "title": "Heathrow parking",
+  "line": "Meet & Greet at the terminal",
+  "cta": "Book at urbooktravel.com"
+ },
+ "scenes": [
+  {
+   "seconds": 2.6,
+   "src": "ads/parking/airport-terminal_portrait_960x1200.jpg",
+   "hook": "Stop paying your lift's *parking*",
+   "say": "Stop paying for your lift's Heathrow parking.",
+   "caption": " "
+  },
+  {
+   "seconds": 2.4,
+   "src": "backgrounds/airport/pexels-16562841.jpg",
+   "caption": "No *forecourt* pick-ups",
+   "say": "Heathrow bans pick-ups on the forecourt."
+  },
+  {
+   "seconds": 2.4,
+   "src": "/tmp/run/multistorey-plate-blurred.jpg",
+   "caption": "So your lift *pays* to park",
+   "say": "So your lift has to park, and pay."
+  },
+  {
+   "seconds": 2.4,
+   "src": "backgrounds/parking/pexels-17051849.jpg",
+   "caption": "Hack: *Park & Ride* pick-up",
+   "say": "The hack? Meet them at Park and Ride."
+  },
+  {
+   "seconds": 2.4,
+   "src": "backgrounds/parking/pexels-16896042.jpg",
+   "caption": "*29 minutes* cost nothing",
+   "say": "The first 29 minutes cost nothing.",
+   "spoken": "The first twenty-nine minutes cost nothing."
+  },
+  {
+   "seconds": 2.4,
+   "src": "backgrounds/transfer/pexels-39075475.jpg",
+   "caption": "Shuttle every *15 minutes*",
+   "say": "Shuttles run every 15 minutes.",
+   "spoken": "Shuttles run every fifteen minutes."
+  },
+  {
+   "seconds": 2.2,
+   "src": "backgrounds/flight/pexels-3912838.jpg",
+   "caption": "Or skip the *lift*",
+   "say": "Or skip the lift at Heathrow."
+  },
+  {
+   "seconds": 2.4,
+   "src": "ads/parking/parking-underground-bright_portrait_960x1200.jpg",
+   "caption": "Keys at the *terminal*",
+   "say": "Meet and Greet: keys at the terminal."
+  },
+  {
+   "seconds": 2.4,
+   "src": "backgrounds/transfer/pexels-17455628.jpg",
+   "caption": "Land. Car at the *same spot*",
+   "say": "Land, and collect your car from the same spot."
+  },
+  {
+   "seconds": 2.4,
+   "src": "backgrounds/flight/pexels-9129698.jpg",
+   "caption": "Stop paying their *parking*",
+   "say": "So stop paying for your lift's parking."
+  }
+ ]
+}

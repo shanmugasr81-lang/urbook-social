@@ -1,0 +1,16 @@
+voice: bf_alice
+music: audio/09-island-breeze.m4a (not in the last 8 audio rows; oldest eligible, last used 2026-12-04 – lesson 0c265629; previous reel bm_daniel + sunrise-journey – new pair)
+spec: reels/specs/parking-heathrow-lift-pickup.json
+plan: daily plan 12-14 (lesson 92a1c046) · Heathrow hacks · "Stop paying for a lift's parking. Do this at Heathrow arrivals."
+history checked (G41): 12-21 plan covers the drop-off charge (kept separate, no £ figure today); 12-11 Meet & Greet no-shuttle reel – today's new angle is pick-up at arrivals
+hook: Stop paying for your lift's Heathrow parking. (spoken; hookscore 85.6 STRONG, top of 8; next best 70.0) · on screen "Stop paying your lift's parking" (5 words)
+hook formula: #2 Negative Command (yesterday: The Objection) · loop: last line "So stop paying for your lift's parking."
+facts: heathrow.com passenger-pick-up + terminal-drop-off-charge (read 14 Dec 2026): no pick-ups on forecourts; Park & Ride first 29 min no charge, shuttle every 15 min; T4 Park & Ride Zone A; drop-off charge each entry. Meet & Greet keys at terminal / collect same spot: Urbook-main ezy-faq.js
+price: none shown (urbook); Heathrow '29 minutes cost nothing' from heathrow.com 14 Dec 2026
+challenge: none (Monday)
+photos: ads/parking/airport-terminal_portrait_960x1200.jpg (cover), backgrounds/airport/pexels-16562841.jpg, ads/parking/parking-multistorey_portrait_960x1200.jpg (plate blurred in render-only copy), backgrounds/parking/pexels-17051849.jpg, backgrounds/parking/pexels-16896042.jpg, backgrounds/transfer/pexels-39075475.jpg, backgrounds/flight/pexels-3912838.jpg, ads/parking/parking-underground-bright_portrait_960x1200.jpg, backgrounds/transfer/pexels-17455628.jpg, backgrounds/flight/pexels-9129698.jpg (closest match – pool used within 28 days, least recently used)
+storyboard: PASS · 10 beats · 30.5 s · -14.4 LUFS
+beats: PASS 25.1 s script · caption: REVIEW (only WARN = tagged link, required by v13 A3) · human 81.5 PASS
+AI label: synthetic voice
+youtube title: Picking someone up at Heathrow? Do this, not the forecourt
+tiktok title: Stop paying for your lift's Heathrow parking – do this at arrivals
