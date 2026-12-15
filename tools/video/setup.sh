@@ -5,7 +5,7 @@ set -u
 cd "$(dirname "$0")"
 CH="$(python3 -c 'from playwright.sync_api import sync_playwright as s; p=s().start(); print(p.chromium.executable_path); p.stop()' 2>/dev/null || true)"
 export URBOOK_CHROME="$CH" PUPPETEER_EXECUTABLE_PATH="$CH" CHROME_PATH="$CH"
-pip install --break-system-packages -q faster-whisper "av>=11,<14" yt-dlp kokoro-onnx soundfile "opencv-python-headless<5" >/dev/null 2>&1   # av 14+ breaks faster-whisper audio decoding (26 Nov 2026)
+pip install --break-system-packages -q faster-whisper "av>=11,<14" yt-dlp kokoro-onnx soundfile cairosvg pillow "opencv-python-headless<5" >/dev/null 2>&1   # av 14+ breaks faster-whisper audio decoding (26 Nov 2026)
 (cd remotion && npm install --silent --no-audit --no-fund >/dev/null 2>&1)
 ok(){ echo "PASS  $1"; }; bad(){ echo "FAIL  $1 – $2"; }
 T=$(mktemp -d)
@@ -37,3 +37,10 @@ k=Kokoro('$K/kokoro-v1.0.onnx','$K/voices-v1.0.bin'); a,sr=k.create('Hello from 
 # 7 Storyboard check + sound effects (29 Nov 2026). OpenCV 4.x – 5.x dropped the face models the check uses.
 python3 -c "import cv2,os; assert os.path.exists(os.path.join(cv2.data.haarcascades,'haarcascade_frontalface_default.xml'))" >/dev/null 2>&1 && ok "Storyboard check (OpenCV $(python3 -c 'import cv2;print(cv2.__version__)'))" || bad Storyboard "OpenCV 4 face model missing"
 python3 sfx.py make >/dev/null 2>&1 && ok "Sound effects (audio/sfx/pop.wav, whoosh.wav)" || bad SFX "could not build"
+
+# 8 Talking mascots Nila + Giri (15 Dec 2026) – tools/video/mascot_reel.py, art in brand/mascots/
+(cd ../.. && python3 -c "
+import sys; sys.argv=['x']; import importlib.util as u
+s=u.spec_from_file_location('m','tools/video/mascot_reel.py'); m=u.module_from_spec(s); s.loader.exec_module(m)
+m.ensure_font(); assert m.sprites('giri')
+") >/dev/null 2>&1 && ok "Mascot reels (Nila + Giri, Kokoro voices)" || bad Mascot "mascot_reel.py could not draw"
