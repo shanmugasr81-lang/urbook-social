@@ -14,7 +14,9 @@ script.json:
   "end":   {"title": "urbooktravel.com", "sub": "...", "code": "URFIRST10 · £10 off first booking"},
   "music": "audio/airport-calm.m4a"
 }
-who: "alfie" | "poppy" | "bea". Optional per line "voice": a recorded/vidIQ audio file instead of the built-in voice.
+who: "alfie" | "poppy" | "bea".
+Optional per line "clip": a walking/moving video of the family (e.g. brand/mascots/clips/walk-airport.mp4). That line then shows
+the clip full-screen (the speaker's voice plays over it as narration, captions as usual) instead of the still family on a photo. Optional per line "voice": a recorded/vidIQ audio file instead of the built-in voice.
 Voices (Kokoro, Apache-2.0): Alfie bm_george, Poppy bf_emma, Bea bf_lily raised in pitch.
 Preview frames only: MREEL_STILLS=1,5,9 python3 tools/video/family_reel.py script.json /tmp/x.mp4
 """
@@ -109,6 +111,18 @@ def main(spec_p, out_p):
         big = bg_for(i); z = 1.0 + 0.06 * min(1, tt / 6); bh, bw = big.shape[:2]
         cw, ch = int(bw / z), int(bh / z); x0, y0 = (bw - cw) // 2, (bh - ch) // 2
         return cv2.resize(big[y0:y0 + ch, x0:x0 + cw], (W, H), interpolation=cv2.INTER_LINEAR)
+    clips = {}
+    def clip_frame(path, tt):
+        if path not in clips:
+            cap = cv2.VideoCapture(os.path.join(ROOT, path)); fr = []
+            while True:
+                ok, im = cap.read()
+                if not ok: break
+                fr.append(M.cover(im, W, H))
+            if not fr: raise SystemExit(f'cannot read clip {path}')
+            clips[path] = (fr, cap.get(cv2.CAP_PROP_FPS) or 24)
+        fr, cfps = clips[path]
+        return fr[min(len(fr) - 1, int(max(0.0, tt) * cfps))].copy()
     caps = [caption_card(l['who'], l['say']) for l in lines]
     endc = M.end_card(spec.get('end', {}))
     shade = np.zeros((H, W, 4), np.uint8); shade[:, :, :3] = (40, 20, 8)
@@ -131,17 +145,19 @@ def main(spec_p, out_p):
                '-c:a', 'aac', '-b:a', '160k', '-t', f'{total:.2f}', '-movflags', '+faststart', out_p + '.part.mp4'], stdin=subprocess.PIPE)
     for f in ([int(x * FPS) for x in stills] or range(nfr)):
         t = f / FPS; s = seg_at(min(t, talk_end - 0.01)); i = s['i']
-        frame = bgframe(i, t - s['t0'] + 1)
-        if i > 0 and t - segs[i]['t0'] + GAP / 2 < 0.4 and lines[i].get('bg') != lines[i - 1].get('bg'):
+        clip = lines[i].get('clip')
+        frame = clip_frame(clip, t - s['t0'] + GAP / 2) if clip else bgframe(i, t - s['t0'] + 1)
+        if not clip and i > 0 and t - segs[i]['t0'] + GAP / 2 < 0.4 and lines[i].get('bg') != lines[i - 1].get('bg'):
             k = max(0.0, (t - segs[i]['t0'] + GAP / 2) / 0.4)
             frame = cv2.addWeighted(bgframe(i - 1, t - segs[i - 1]['t0'] + 1), 1 - k, frame, k, 0)
         M.blend(frame, shade, 0, 0)
         g = grp
-        if spk[f] in mouths and lvl[f] > 0.05:
+        if not clip:
+          if spk[f] in mouths and lvl[f] > 0.05:
             cx, cy = mouths[spk[f]]; g = jaw(grp, cx, cy, 6.5 * S * lvl[f], S)
-        breathe = int(round(2 * math.sin(t * 1.7)))
-        M.blend(frame, floor, gx, FEET - 50)
-        M.blend(frame, g, gx, gy + breathe)
+          breathe = int(round(2 * math.sin(t * 1.7)))
+          M.blend(frame, floor, gx, FEET - 50)
+          M.blend(frame, g, gx, gy + breathe)
         if t < talk_end:
             c = caps[i]; pop = min(1.0, (t - s['t0'] + GAP / 2) / 0.18)
             if pop < 1: c = cv2.resize(c, (max(1, int(c.shape[1] * (0.9 + 0.1 * pop))), max(1, int(c.shape[0] * (0.9 + 0.1 * pop)))))
