@@ -47,10 +47,10 @@ on the release `model-whisper-base.en` of this repo, and `setup.sh` downloads it
 - `python3 tools/video/sfx.py make` builds `audio/sfx/pop.wav` + `whoosh.wav` (synthesised, urbook-owned). `make_reel.py` mixes a pop at each new caption and a whoosh into the end card (`"sfx": false` turns it off; keepSound reels are off unless `"sfx": true`). Tested on the 26 Nov reel: effects ~10 dB under the voice, loudness unchanged at −14.2 LUFS.
 - Style: `reels/STYLE-GUIDE.md`.
 
-## Talking mascot reels – Nila + Giri (15 Dec 2026)
+## Talking mascot reels – Poppy + Alfie (15 Dec 2026)
 `python3 tools/video/mascot_reel.py reels/mascot/<date>-<topic>.json reels/mascot/<date>-<topic>.mp4` (from the repo root, after setup.sh).
-- Script JSON: `lines` [{who: nila|giri, say, bg}], `end` {title, sub, code}, `music` (audio/…). See `reels/mascot/2026-12-17-holidays.json`.
+- Script JSON: `lines` [{who: poppy|alfie, say, bg}], `end` {title, sub, code}, `music` (audio/…). See `reels/mascot/2026-12-17-holidays.json`.
 - Real photo behind every line (slow zoom), the speaker big and talking (mouth follows the voice), the other one smaller, captions in the safe zone, music bed, end card with logo + code. ~30 s to render a 20 s reel.
-- Voices: Kokoro British – Nila `bf_emma`, Giri `bm_george`. A line can use a recorded or vidIQ voiceover instead: `"voice": "path.mp3"` (lip-sync follows it).
-- Nila = holidays (urbooktravel.com), Giri = parking + transfers (urbook.co.uk). Lines ≤ 14 words, honest facts only, codes only real ones (URFIRST10, URBACK5).
+- Voices: Kokoro British – Poppy `bf_emma`, Alfie `bm_george`. A line can use a recorded or vidIQ voiceover instead: `"voice": "path.mp3"` (lip-sync follows it).
+- Poppy = holidays (urbooktravel.com), Alfie = parking + transfers (urbook.co.uk). Lines ≤ 14 words, honest facts only, codes only real ones (URFIRST10, URBACK5).
 - Preview frames without rendering: `MREEL_STILLS=1,5,9 python3 tools/video/mascot_reel.py script.json /tmp/x.mp4`.

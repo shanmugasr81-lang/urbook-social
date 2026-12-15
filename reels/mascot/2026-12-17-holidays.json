@@ -1,10 +1,10 @@
 {
   "lines": [
-    {"who": "nila", "say": "Planning next year's holiday?", "bg": "backgrounds/airport/pexels-16562841.jpg"},
-    {"who": "giri", "say": "Nila, I'll sort the airport parking.", "bg": "backgrounds/parking/pexels-16896042.jpg"},
-    {"who": "nila", "say": "And I'll plan the trip! The UK, Europe, Nepal, Sri Lanka and India.", "bg": "holiday/photos/nepal/nepal-lodge-garden-annapurna-sunrise-hd.jpg"},
-    {"who": "giri", "say": "Hotels and transport included. You book your own flights.", "bg": "backgrounds/holiday/unsplash-jpTT_SAU034.jpg"},
-    {"who": "nila", "say": "First booking? Use URFIRST10 for ten pounds off.", "bg": "backgrounds/holiday/unsplash-ii0oWs5abCo.jpg"}
+    {"who": "poppy", "say": "Planning next year's holiday?", "bg": "backgrounds/airport/pexels-16562841.jpg"},
+    {"who": "alfie", "say": "Poppy, I'll sort the airport parking.", "bg": "backgrounds/parking/pexels-16896042.jpg"},
+    {"who": "poppy", "say": "And I'll plan the trip! The UK, Europe, Nepal, Sri Lanka and India.", "bg": "holiday/photos/nepal/nepal-lodge-garden-annapurna-sunrise-hd.jpg"},
+    {"who": "alfie", "say": "Hotels and transport included. You book your own flights.", "bg": "backgrounds/holiday/unsplash-jpTT_SAU034.jpg"},
+    {"who": "poppy", "say": "First booking? Use URFIRST10 for ten pounds off.", "bg": "backgrounds/holiday/unsplash-ii0oWs5abCo.jpg"}
   ],
   "end": {"title": "urbooktravel.com", "sub": "Holidays in the UK, Europe, Nepal, Sri Lanka & India", "code": "URFIRST10 · £10 off first booking"},
   "music": "audio/airport-calm.m4a"

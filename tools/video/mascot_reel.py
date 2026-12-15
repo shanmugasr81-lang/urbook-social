@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""urbook talking mascot reel – Nila (holidays) and Giri (parking/transfers).
+"""urbook talking mascot reel – Poppy (holidays) and Alfie (parking/transfers).
 
 Makes a 1080x1920 30 fps Reel/TikTok: REAL photos behind (slow zoom, one per line),
 the speaking elephant big and talking (mouth follows the voice, blinks, bobs),
@@ -10,17 +10,17 @@ Usage:
 
 script.json:
 {
-  "lines": [ {"who": "nila", "say": "Planning next year's holiday?", "bg": "backgrounds/airport/pexels-2833379.jpg"}, ... ],
+  "lines": [ {"who": "poppy", "say": "Planning next year's holiday?", "bg": "backgrounds/airport/pexels-2833379.jpg"}, ... ],
   "end":   {"title": "urbooktravel.com", "sub": "UK, Europe, Nepal, Sri Lanka & India", "code": "URFIRST10 · £10 off your first booking"},
   "music": "audio/airport-calm.m4a"          (optional, from audio/)
 }
-- who: "nila" (female, holidays) or "giri" (male, parking + transfers). Only the mascots in the lines appear.
+- who: "poppy" (female, holidays) or "alfie" (male, parking + transfers). Old names nila/giri still work. Only the mascots in the lines appear.
 - say: what is spoken AND shown as captions. Short lines (≤ 14 words). Honest facts only.
 - bg: a real photo from this repo (backgrounds/, holiday/photos/, parking/photos/ …). Optional per line.
 - "voice": optional per line, path to a recorded or vidIQ voiceover (wav/mp3/m4a) to use instead of the
   built-in voice – the lip-sync follows whatever audio is given.
 
-Voices: Kokoro-82M (Apache-2.0) British voices – Nila = bf_emma, Giri = bm_george (same engine as setup.sh step 6;
+Voices: Kokoro-82M (Apache-2.0) British voices – Poppy = bf_emma, Alfie = bm_george (same engine as setup.sh step 6;
 model files from GitHub releases into models/kokoro/, never committed).
 Run from the repo root after `bash tools/video/setup.sh`. Also needs: pip install cairosvg pillow (setup installs them).
 """
@@ -33,8 +33,8 @@ NAVY, ORANGE, AMBER = '#0E2A47', '#F5821F', '#FFB020'
 ROOT = os.getcwd()
 CACHE = os.path.expanduser('~/.cache/urbook-mascot')
 VOICES = {  # Kokoro British voices
-    'nila': ('bf_emma', 1.0),    # warm British female
-    'giri': ('bm_george', 1.0),  # friendly British male
+    'poppy': ('bf_emma', 1.0),    # warm British female
+    'alfie': ('bm_george', 1.0),  # friendly British male
 }
 FONT_URL = None  # fonts come from npm @expo-google-fonts/manrope (OFL), see ensure_font()
 
@@ -52,7 +52,7 @@ def elephant(who, mouth=0.0, blink=False):
     s.append(f'<ellipse cx="150" cy="252" rx="72" ry="58" fill="{body}" {st}/>')
     for x in (112, 123, 134, 166, 177, 188):
         s.append(f'<ellipse cx="{x}" cy="320" rx="4.5" ry="3" fill="#F4F1EC"/>')
-    if who == 'giri':
+    if who == 'alfie':
         s.append(f'<path d="M86 236 Q150 205 214 236 L214 262 Q150 292 86 262 Z" fill="{NAVY}"/>')
         s.append(f'<path d="M180 222 Q205 230 214 240 L214 262 Q200 270 184 276 Z" fill="{AMBER}"/>')
         s.append(f'<text x="128" y="258" font-family="Manrope, sans-serif" font-weight="800" font-size="14" fill="#fff">ur<tspan fill="{AMBER}">book</tspan></text>')
@@ -75,7 +75,7 @@ def elephant(who, mouth=0.0, blink=False):
         else:
             s.append(f'<ellipse cx="{x}" cy="120" rx="10" ry="12" fill="#1C2733"/><circle cx="{x+3}" cy="115" r="3.5" fill="#fff"/>')
     s.append('<path d="M112 98 q10 -8 20 -2 M168 96 q10 -6 20 2" stroke="#1C2733" stroke-width="3.5" fill="none" stroke-linecap="round"/>')
-    if who == 'nila':
+    if who == 'poppy':
         s.append('<path d="M111 111 l-6 -4 M189 111 l6 -4" stroke="#1C2733" stroke-width="3" stroke-linecap="round"/>')
         s.append(f'<path d="M92 186 Q150 214 208 186 L210 202 Q150 232 90 202 Z" fill="{ORANGE}"/>')
         s.append(f'<path d="M176 206 L196 250 L180 252 L166 212 Z" fill="{ORANGE}"/><path d="M178 214 L192 248" stroke="{AMBER}" stroke-width="3"/>')
@@ -187,7 +187,7 @@ def caption_card(name, text):
     img = Image.new('RGBA', (bw, bh + 58), (0, 0, 0, 0))
     d = ImageDraw.Draw(img)
     pill_w = int(fn.getlength(name.upper())) + 44
-    d.rounded_rectangle([0, 0, pill_w, 50], 25, fill=rgba(ORANGE if name == 'Nila' else AMBER))
+    d.rounded_rectangle([0, 0, pill_w, 50], 25, fill=rgba(ORANGE if name == 'Poppy' else AMBER))
     d.text((22, 7), name.upper(), font=fn, fill=rgba(NAVY))
     d.rounded_rectangle([0, 58, bw, 58 + bh], 30, fill=rgba(NAVY, 232))
     for i, l in enumerate(lines):
@@ -219,7 +219,8 @@ def end_card(end):
 def main(spec_p, out_p):
     spec = json.load(open(spec_p))
     lines = spec['lines']
-    who_set = [w for w in ('nila', 'giri') if any(l['who'] == w for l in lines)]
+    for l in lines: l['who'] = {'nila': 'poppy', 'giri': 'alfie'}.get(l['who'], l['who'])
+    who_set = [w for w in ('poppy', 'alfie') if any(l['who'] == w for l in lines)]
     tmp = tempfile.mkdtemp(prefix='mreel-')
     GAP, LEAD, ENDS = 0.25, 0.5, 2.8
     # 1) voice per line
@@ -281,7 +282,7 @@ def main(spec_p, out_p):
         shade[y, :, 3] = int(a)
     shade[:, :, :3] = (40, 20, 8)
     # positions: speaking mascot full size, the other 62 %
-    anchor = {'nila': 280, 'giri': 720} if len(who_set) == 2 else {who_set[0]: 420}
+    anchor = {'poppy': 280, 'alfie': 720} if len(who_set) == 2 else {who_set[0]: 420}
     FEET = 1450
 
     def seg_at(t):
@@ -325,7 +326,7 @@ def main(spec_p, out_p):
             else: sc = 1.0 - 0.3 * k if prev == w else 0.7
             lv = level[w][f] if w == s['who'] else 0
             mi = int(round(lv * (len(MOUTHS) - 1)))
-            bl = ((f + (0 if w == 'nila' else 47)) % 110) < 4
+            bl = ((f + (0 if w == 'poppy' else 47)) % 110) < 4
             img = spr[w][(mi, bl)]
             if abs(sc - 1) > 0.01:
                 img = cv2.resize(img, (int(img.shape[1] * sc), int(img.shape[0] * sc)), interpolation=cv2.INTER_AREA)

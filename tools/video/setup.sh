@@ -38,9 +38,9 @@ k=Kokoro('$K/kokoro-v1.0.onnx','$K/voices-v1.0.bin'); a,sr=k.create('Hello from 
 python3 -c "import cv2,os; assert os.path.exists(os.path.join(cv2.data.haarcascades,'haarcascade_frontalface_default.xml'))" >/dev/null 2>&1 && ok "Storyboard check (OpenCV $(python3 -c 'import cv2;print(cv2.__version__)'))" || bad Storyboard "OpenCV 4 face model missing"
 python3 sfx.py make >/dev/null 2>&1 && ok "Sound effects (audio/sfx/pop.wav, whoosh.wav)" || bad SFX "could not build"
 
-# 8 Talking mascots Nila + Giri (15 Dec 2026) – tools/video/mascot_reel.py, art in brand/mascots/
+# 8 Talking mascots Poppy + Alfie (15 Dec 2026) – tools/video/mascot_reel.py, art in brand/mascots/
 (cd ../.. && python3 -c "
 import sys; sys.argv=['x']; import importlib.util as u
 s=u.spec_from_file_location('m','tools/video/mascot_reel.py'); m=u.module_from_spec(s); s.loader.exec_module(m)
-m.ensure_font(); assert m.sprites('giri')
-") >/dev/null 2>&1 && ok "Mascot reels (Nila + Giri, Kokoro voices)" || bad Mascot "mascot_reel.py could not draw"
+m.ensure_font(); assert m.sprites('alfie')
+") >/dev/null 2>&1 && ok "Mascot reels (Poppy + Alfie, Kokoro voices)" || bad Mascot "mascot_reel.py could not draw"
