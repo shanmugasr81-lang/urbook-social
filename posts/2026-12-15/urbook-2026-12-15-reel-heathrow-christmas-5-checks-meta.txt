@@ -1,0 +1,23 @@
+voice: bm_daniel
+music: audio/05-lofi-departures.m4a (not in the last 8 audio rows; oldest eligible, last used 2026-12-05 – lesson 0c265629; previous reel bf_alice + 09-island-breeze – new pair)
+spec: reels/specs/family-heathrow-christmas-5-checks.json
+plan: daily plan 12-15 (lesson 92a1c046) · Family logistics · "Stop forgetting things before your Christmas flight. 5 checks for you." – plan said Carousel; reel kept as on 12-05/12-10 (one video to Instagram, TikTok, YouTube)
+history checked (G41): 12-14 covered forecourt pick-ups; 12-21 plan covers the drop-off charge in depth (no £ figure used today)
+hook: Heathrow at Christmas? Five checks before you leave. (spoken; hookscore 84.4 STRONG – rewrite after 8 tried, best of the 8 was 80.0 'Nobody tells you…', next 79.4) · on screen "Heathrow at Christmas? 5 checks" (5 words)
+hook formula: #10 If This, Then Watch + numbered list (yesterday: #2 Negative Command – the plan's "Stop…" hook not used for that reason) · loop: last line "Five checks before you leave. Which one would you forget?"
+learned from: I-20261213-2 (Christmas Heathrow problem→fix, on-screen options) · lessons: 92a1c046, 52452a40, b0740cfb, 62e29c12, 1e7549f2, eadfd59e, c2977f01, df73f890, 21b0ac09, 42db4795, 5cb2372f, 0c265629, 385d0be8, e33f3ab2, 12f8d712, 6b6f99f8
+facts: urbook guides on the live site (Articles, read 15 Dec 2026): which-heathrow-terminal-is-my-flight (four terminals 2, 3, 4, 5); heathrow-drop-off-charge (charge each time a vehicle enters a terminal drop-off area; pay up to midnight the following day; Meet & Greet avoids the forecourt); heathrow.com passenger pick-up (no forecourt pick-ups, read 14 Dec 2026 by the previous run)
+price: none shown
+offer: URFIRST10 £10 / WELCOMEUR 10% first booking · seasonal: XMAS5 £5 off until Thu 31 Dec (discount row, start 14 Dec, 18 days, live in today's read)
+challenge: none (Tuesday)
+search phrases: heathrow drop off charge, heathrow airport parking (SearchConsoleDaily, 28 days)
+link: parking → https://www.urbook.co.uk/ + guide https://www.urbooktravel.com/guides/heathrow-drop-off-charge (YouTube clickable; IG/TikTok "on our profile")
+tag: @heathrow_airport (Instagram, KnowledgeBase social-tags) · TikTok/YouTube: no listed handle → no tag
+photos: backgrounds/holiday/packages/uk-london-3day.jpg (cover), backgrounds/airport/pexels-2833379.jpg, backgrounds/flight/pexels-18090300.jpg, backgrounds/parking/pexels-15216662.jpg (plates blurred, render-only copy), backgrounds/airport/pexels-1381416.jpg, backgrounds/holiday/packages/uk-london-day.jpg, backgrounds/parking/pexels-17580917.jpg, backgrounds/parking/pexels-18344080.jpg (plates blurred, render-only copy), backgrounds/flight/pexels-735236.jpg (closest match – pool used within 28 days, least recently used)
+video: none (no Heathrow clips in videos.json)
+storyboard: PASS · 9 beats · 29.2 s · -14.3 LUFS (1st render WARN 2-line captions → shortened)
+beats: PASS 24.4 s script · caption: REVIEW (only WARN = tagged link, required) · human 92.8 PASS
+compliance: PASS
+AI label: synthetic voice -> IG isAiGenerated true, TikTok isAigc true, YouTube isAiGeneratedContent true
+youtube title: Flying from Heathrow this Christmas? 5 checks before you leave
+tiktok title: Heathrow at Christmas? 5 checks before you leave the house
