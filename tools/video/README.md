@@ -54,3 +54,7 @@ on the release `model-whisper-base.en` of this repo, and `setup.sh` downloads it
 - Voices: Kokoro British – Poppy `bf_emma`, Alfie `bm_george`. A line can use a recorded or vidIQ voiceover instead: `"voice": "path.mp3"` (lip-sync follows it).
 - Poppy = holidays (urbooktravel.com), Alfie = parking + transfers (urbook.co.uk). Lines ≤ 14 words, honest facts only, codes only real ones (URFIRST10, URBACK5).
 - Preview frames without rendering: `MREEL_STILLS=1,5,9 python3 tools/video/mascot_reel.py script.json /tmp/x.mp4`.
+
+## Family reels – Alfie, Poppy and Bea (15 Dec 2026, CURRENT)
+`python3 tools/video/family_reel.py reels/mascot/<date>-<topic>.json reels/mascot/<date>-<topic>.mp4` – same script format, `who`: alfie | poppy | bea.
+The 3D family (brand/mascots/urbook-family.png) stands together over a real photo per line; only the speaker's mouth moves (gentle). Use this, not mascot_reel.py, for new posts.

@@ -1,0 +1,21 @@
+{
+ "image": "brand/mascots/urbook-family.png",
+ "mouths": {
+  "alfie": [
+   252,
+   206
+  ],
+  "poppy": [
+   552,
+   249
+  ],
+  "bea": [
+   402,
+   524
+  ]
+ },
+ "size": [
+  766,
+  753
+ ]
+}
