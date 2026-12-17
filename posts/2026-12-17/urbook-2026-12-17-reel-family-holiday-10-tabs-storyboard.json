@@ -1,0 +1,70 @@
+{
+ "reel": "urbook-2026-12-17-reel-family-holiday-10-tabs.mp4",
+ "seconds": 25.1,
+ "lufs": -14.5,
+ "beats": 6,
+ "result": "WARN",
+ "findings": [
+  {
+   "level": "WARN",
+   "check": "long hook",
+   "beat": 1,
+   "note": "7 words on screen"
+  },
+  {
+   "level": "WARN",
+   "check": "slow beat",
+   "beat": 2,
+   "note": "4.0s on one shot"
+  },
+  {
+   "level": "WARN",
+   "check": "2+ caption lines",
+   "beat": 2,
+   "note": "3 lines"
+  },
+  {
+   "level": "WARN",
+   "check": "slow beat",
+   "beat": 3,
+   "note": "4.1s on one shot"
+  },
+  {
+   "level": "WARN",
+   "check": "2+ caption lines",
+   "beat": 3,
+   "note": "3 lines"
+  },
+  {
+   "level": "WARN",
+   "check": "2+ caption lines",
+   "beat": 4,
+   "note": "2 lines"
+  },
+  {
+   "level": "WARN",
+   "check": "slow beat",
+   "beat": 5,
+   "note": "5.1s on one shot"
+  },
+  {
+   "level": "WARN",
+   "check": "2+ caption lines",
+   "beat": 5,
+   "note": "3 lines"
+  },
+  {
+   "level": "WARN",
+   "check": "slow beat",
+   "beat": 6,
+   "note": "4.1s on one shot"
+  },
+  {
+   "level": "WARN",
+   "check": "2+ caption lines",
+   "beat": 6,
+   "note": "3 lines"
+  }
+ ],
+ "storyboard": "urbook-2026-12-17-reel-family-holiday-10-tabs-storyboard.jpg"
+}

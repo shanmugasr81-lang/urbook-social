@@ -1,0 +1,18 @@
+reel: family reel (Alfie, Poppy, Bea) – tools/video/family_reel.py reels/mascot/2026-12-17-holidays-v2.json (lesson 87b8c26a). Shan's ready 2026-12-17-holidays.mp4 re-made: its hook "Planning next year's family holiday?" scored 30.0 WEAK (gate 70), and "Hotels and transport are included" is not true for every live package (UK 7/12 include hotels) → "Most packages include hotels and transport".
+voice: Kokoro bf_emma / bm_george / bf_lily (family_reel) · music: audio/airport-calm.m4a
+plan: Thursday · Holiday dream + challenge (v13.2 B) · segment: family holidaymakers from London
+hook: London families: you don't need 10 tabs. (spoken + on screen, 7 words; hookscore 81.4 STRONG; 14 tried, next best 84.4 "Planning 2027 from London? You don't need ten tabs." rejected – 9 words, beats.py wants ≤8)
+hook formula: #20 Permission (last post 12-15: #10 If This, Then Watch) · loop: last line "Close those tabs."
+learned from: none – learn-social ideas were for a Nepal/Pokhara post (16 Dec) · lessons: 87b8c26a, adcfe674, b7bf388d, b0740cfb, ee211242, 8d0cb875, 0216a13f, 2c8d4cea, d2a44421
+facts: wix."Holidays" active read 17 Dec 2026 – UK 12, Europe 22, Nepal 20, Sri Lanka 10, India 9 live; hotels in inclusions 68/73, transport 72/73; flights excluded (rule A2). Heathrow parking only (A1).
+price: none shown
+offer: URFIRST10 £10 / WELCOMEUR 10% first booking · seasonal: XMAS5 £5 off until Thu 31 Dec (start 14 Dec, 18 days, live in today's read)
+challenge: Sri Lanka has two capitals. Colombo is one. What's the other? · answer: Sri Jayawardenepura Kotte · source: https://en.wikipedia.org/wiki/Capital_of_Sri_Lanka
+search phrases: holiday packages from london (guide/SEO target; SearchConsole 28d top 30 is parking only), heathrow parking
+link: holidays → https://www.urbooktravel.com/ + guide https://www.urbooktravel.com/guides/holiday-parking-and-transfer-one-booking (YouTube clickable; IG/TikTok site as text, guide "on our profile")
+tag: Instagram @lovegreatbritain, TikTok @visitbritain (KnowledgeBase social-tags) · YouTube none
+storyboard: WARN only (no FAIL) · 6 beats · 25.1 s · -14.5 LUFS (1st check FAIL -16.4 LUFS → loudnorm)
+beats: PASS 19.3 s script · caption: READY · human 84.5 PASS · compliance: PASS
+AI label: synthetic voice + AI-made mascot art → IG isAiGenerated true, TikTok isAigc true, YouTube isAiGeneratedContent true
+youtube title: Family holiday from London in 2027? You don't need 10 tabs
+tiktok title: London families: you don't need 10 tabs for your 2027 holiday

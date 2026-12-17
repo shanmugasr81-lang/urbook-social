@@ -1,0 +1,40 @@
+{
+ "lines": [
+  {
+   "who": "poppy",
+   "say": "London families: you don't need 10 tabs.",
+   "bg": "backgrounds/airport/pexels-16562841.jpg"
+  },
+  {
+   "who": "alfie",
+   "say": "I'll book our Heathrow parking, Poppy. One tab, done.",
+   "bg": "backgrounds/parking/pexels-16896042.jpg"
+  },
+  {
+   "who": "poppy",
+   "say": "And I'll pick the trip: UK, Europe, Nepal, Sri Lanka, India.",
+   "bg": "holiday/photos/nepal/nepal-lodge-garden-annapurna-sunrise-hd.jpg"
+  },
+  {
+   "who": "bea",
+   "say": "Can I bring my little suitcase too?",
+   "bg": "backgrounds/holiday/unsplash-jpTT_SAU034.jpg"
+  },
+  {
+   "who": "alfie",
+   "say": "Of course, Bea! Most packages include hotels and transport.",
+   "bg": "backgrounds/holiday/unsplash-jpTT_SAU034.jpg"
+  },
+  {
+   "who": "poppy",
+   "say": "First booking? URFIRST10 takes ten pounds off. Close those tabs.",
+   "bg": "backgrounds/holiday/unsplash-ii0oWs5abCo.jpg"
+  }
+ ],
+ "end": {
+  "title": "urbooktravel.com",
+  "sub": "Holidays in the UK, Europe, Nepal, Sri Lanka & India",
+  "code": "URFIRST10 · £10 off first booking"
+ },
+ "music": "audio/airport-calm.m4a"
+}
