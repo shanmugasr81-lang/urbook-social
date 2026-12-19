@@ -1,0 +1,18 @@
+reel: family reel (Alfie, Poppy, Bea) – tools/video/family_reel.py reels/mascot/2026-12-19-heathrow-drop-off.json (lesson 87b8c26a); loudnorm to -14.6 LUFS
+voice: Kokoro bm_george / bf_emma / bf_lily (family_reel) · music: audio/soft-travel.m4a (last post airport-calm)
+plan: Saturday · Transfers / family logistics + challenge (v13.2 B) · segment: London families flying from Heathrow at Christmas · offer stage: Attraction
+hook: Nobody tells you Heathrow drop-off is £7. (spoken + on screen, 7 words; hookscore 84.4 STRONG; 14 tried incl. 8 in hooks.txt, best 100.0 "Nobody tells you Heathrow drop-off costs £7 a go." – storyboard hook ran to 4 lines, so shortened)
+hook formula: #3 Nobody Tells You (last post 12-17: #20 Permission) · loop: last line "Nobody does the drop-off."
+learned from: none – newest learn-social ideas (15 Dec) were for a Nepal/Pokhara post · lessons: 87b8c26a, adcfe674, b7bf388d, d2a44421, b0740cfb, ee211242, 8d0cb875, 0216a13f, 2c8d4cea, 52452a40
+facts: urbooktravel.com guide heathrow-drop-off-charge (wix."Articles", updated 15 Dec 2026): £7 per entry T2–T5, pay by midnight next day, £80 charge, no waiting/pick-ups. Airport taxis sold on urbooktravel.com (lesson d2a44421). Transfers at Heathrow, Gatwick, Luton, Stansted, London City, Southend (rule A1).
+price: none of ours shown (Heathrow's own £7 / £80 charges, from our guide)
+offer: URFIRST10 £10 / WELCOMEUR 10% first booking · seasonal: XMAS5 £5 off until Thu 31 Dec (live in today's read)
+challenge: Heathrow has Terminals 2 to 5 today. In which year did Terminal 1 close? · answer: 2015 (29 Jun 2015) · source: https://www.businesstraveller.com/news/2015/06/29/heathrow-t1-closes-today/
+search phrases: heathrow drop off charge (SearchConsole 28d: 131 impr + variants), heathrow airport taxi
+link: taxi → https://www.urbooktravel.com/ + guide https://www.urbooktravel.com/guides/heathrow-drop-off-charge (YouTube clickable; IG/TikTok site as text, guide "on our profile")
+tag: Instagram @heathrow_airport (KnowledgeBase social-tags) · TikTok/YouTube none · IG location left out (ambiguous, KB note)
+storyboard: WARN only (no FAIL) · 6 beats · 24.8 s · -14.6 LUFS
+beats: PASS 19.3 s script · caption: READY · human 91.1 PASS · compliance: PASS
+AI label: synthetic voice + AI-made mascot art → IG isAiGenerated true, TikTok isAigc true, YouTube isAiGeneratedContent true
+youtube title: Heathrow drop-off charge: £7 a go, £80 if you forget
+tiktok title: Nobody tells you Heathrow drop-off is £7
