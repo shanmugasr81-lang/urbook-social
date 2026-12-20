@@ -1,0 +1,40 @@
+{
+ "lines": [
+  {
+   "who": "alfie",
+   "say": "Stop turning up at Heathrow. Book first.",
+   "bg": "ads/parking/parking-underground-bright_portrait_960x1200.jpg"
+  },
+  {
+   "who": "poppy",
+   "say": "Christmas weeks are busy. Cheaper spaces go first.",
+   "bg": "backgrounds/parking/pexels-17051849.jpg"
+  },
+  {
+   "who": "bea",
+   "say": "Can we keep our car keys, Daddy?",
+   "bg": "backgrounds/parking/pexels-17580917.jpg"
+  },
+  {
+   "who": "alfie",
+   "say": "Self Park, Bea. Or Meet and Greet at the terminal.",
+   "bg": "backgrounds/airport/pexels-1381416.jpg"
+  },
+  {
+   "who": "poppy",
+   "say": "XMAS5 is five pounds off until 31 December.",
+   "bg": "ads/parking/airport-plane-takeoff_portrait_960x1200.jpg"
+  },
+  {
+   "who": "alfie",
+   "say": "Compare at urbook.co.uk. Don't turn up. Book first.",
+   "bg": "ads/parking/parking-underground-bright_portrait_960x1200.jpg"
+  }
+ ],
+ "end": {
+  "title": "urbook.co.uk",
+  "sub": "Heathrow parking · Meet & Greet · Park & Ride · Self Park",
+  "code": "XMAS5 · £5 off until 31 Dec"
+ },
+ "music": "audio/lounge-evening.m4a"
+}

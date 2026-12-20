@@ -1,0 +1,19 @@
+reel: family reel (Alfie, Poppy, Bea) – tools/video/family_reel.py reels/mascot/2026-12-20-heathrow-book-first.json (lesson 87b8c26a); two-pass loudnorm to -14.4 LUFS
+voice: Kokoro bm_george / bf_emma / bf_lily (family_reel) · music: audio/lounge-evening.m4a (seq 4, last used 2026-12-07; not in last 8 posts)
+plan: Sunday · Offer or seasonal (v13.2 B; only discount-led post of week 14–20 Dec) · segment: London flyers parking at Heathrow over Christmas/New Year · offer stage: Attraction (XMAS5, URFIRST10/WELCOMEUR)
+hook: Stop turning up at Heathrow. Book first. (spoken + on screen, 7 words; hookscore 94.8 STRONG; 15 tried, next best 94.8 "Stop turning up at Heathrow parking. Book first." – 48 chars, storyboard hook-line limit)
+hook formula: #2 Negative Command (last post 12-19: #3 Nobody Tells You) · loop: last line "Don't turn up. Book first."
+learned from: none – learn-social 20 Dec angles were London-at-Christmas tour / New Year kids / Kerala; Sunday pillar is offer/seasonal · lessons: 87b8c26a, adcfe674, 52452a40, 0c265629, 385d0be8, df73f890, ee211242, 8d0cb875, 0216a13f, 2c8d4cea, 6f6bc170
+facts: urbooktravel.com guide cheap-heathrow-parking-tips (wix."Articles"): pay-on-the-day costs most, Christmas weeks busy / cheaper spaces go first, compare 3 types; brand facts Self Park keeps keys, M&G at terminal; Terms rule A4 (Cover 24 h, Cover + SMS fees not refunded)
+price: none shown (no £ prices; only code values)
+offer: XMAS5 £5 off until Thu 31 Dec (start 14 Dec, 18 days, live in today's read) · URFIRST10 £10 / WELCOMEUR 10% first booking · one code per booking
+challenge: none (Sunday – Thu/Sat only)
+search phrases: cheap heathrow parking (SearchConsole 28d 222 impr + variants), heathrow parking charges (54)
+link: parking → https://www.urbook.co.uk/ + guide https://www.urbooktravel.com/guides/cheap-heathrow-parking-tips (YouTube clickable; IG/TikTok site as text, guide "on our profile")
+tag: Instagram @heathrow_airport (KnowledgeBase social-tags) · TikTok/YouTube none · IG location left out (KB bddbd4b9)
+photos: ads/parking/parking-underground-bright_portrait (x2, frame 1 + loop), backgrounds/parking/pexels-17051849, parking/pexels-17580917, airport/pexels-1381416, ads/parking/airport-plane-takeoff_portrait (mid-reel) – closest match: parking/airport pool all used within 28 days
+storyboard: WARN only (no FAIL; red boxes = mascot/reflection false positives) · 6 beats · 23.8 s · -14.4 LUFS
+beats: PASS 18.4 s script · caption: READY · human 86.2 PASS · compliance: PASS
+AI label: synthetic voice + AI-made mascot art → IG isAiGenerated true, TikTok isAigc true, YouTube isAiGeneratedContent true
+youtube title: Heathrow parking at Christmas: stop turning up, book first
+tiktok title: Stop turning up at Heathrow parking. Book first.
