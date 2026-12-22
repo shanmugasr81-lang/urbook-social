@@ -1,0 +1,46 @@
+{
+ "reel": "urbook-2026-12-22-reel-heathrow-two-calls.mp4",
+ "seconds": 21.7,
+ "lufs": -14.3,
+ "beats": 6,
+ "result": "WARN",
+ "findings": [
+  {
+   "level": "WARN",
+   "check": "long hook",
+   "beat": 1,
+   "note": "8 words on screen"
+  },
+  {
+   "level": "WARN",
+   "check": "2+ caption lines",
+   "beat": 2,
+   "note": "2 lines"
+  },
+  {
+   "level": "WARN",
+   "check": "2+ caption lines",
+   "beat": 4,
+   "note": "2 lines"
+  },
+  {
+   "level": "WARN",
+   "check": "2+ caption lines",
+   "beat": 5,
+   "note": "2 lines"
+  },
+  {
+   "level": "WARN",
+   "check": "slow beat",
+   "beat": 6,
+   "note": "4.2s on one shot"
+  },
+  {
+   "level": "WARN",
+   "check": "2+ caption lines",
+   "beat": 6,
+   "note": "2 lines"
+  }
+ ],
+ "storyboard": "urbook-2026-12-22-reel-heathrow-two-calls-storyboard.jpg"
+}

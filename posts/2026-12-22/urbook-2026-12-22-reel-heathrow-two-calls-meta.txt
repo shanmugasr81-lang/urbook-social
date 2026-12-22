@@ -1,0 +1,19 @@
+reel: family reel (Alfie, Poppy, Bea) – tools/video/family_reel.py reels/mascot/2026-12-22-heathrow-two-calls.json (lesson 87b8c26a); two-pass loudnorm to -14.3 LUFS; SRT from the TTS line timings (faster-whisper model download blocked by the proxy)
+voice: Kokoro bm_george / bf_emma / bf_lily (family_reel) · music: audio/06-acoustic-roadtrip.m4a (seq 6, last used 2026-12-08; not in last 8 posts; fits family)
+plan: Tuesday · Heathrow hacks (v13.2 B; next pillar after Sun offer 12-20) · segment: London families flying home to Heathrow after New Year · offer stage: Attraction (XMAS5 / URFIRST10 / WELCOMEUR) – test variable: return-trip tip instead of departure tip
+hook: Nobody tells you it's two calls at Heathrow. (spoken + on screen, 8 words; hookscore 84.4 STRONG; 25 tried over 4 rounds, formulas #3 #20 #2 #10 #12 #16; next best 84.4 "Nobody tells you Meet and Greet needs two calls." – 9 words ran the hook past 3 s; #2 Negative Command 84.4 skipped = last post's formula)
+hook formula: #3 Nobody Tells You (last post 12-20: #2 Negative Command) · loop: last line "Land, two calls, drive home."
+learned from: I-20261220-2 (learn-social: Heathrow problem→fix with Alfie, "Flying back after New Year with kids and cases?", ask "Lift, taxi or park?") · lessons: 659e7e1c, 87b8c26a, adcfe674, 52452a40, 3abaa1d5, b0740cfb, ee211242, 0216a13f, 2c8d4cea, 8d0cb875
+facts: urbooktravel.com guide how-early-to-arrive-at-heathrow (wix."Articles", read 22 Dec 2026): return = call when you land so the car can be prepared, call again with your bags, for Meet & Greet the second call dispatches the car; Park & Ride return = free train to T4 if needed, then the return shuttle (T2/T3/T5 via T4). Brand facts: Meet & Greet, Park & Ride, Self Park compared side by side.
+price: none shown (no £ prices; only code values)
+offer: XMAS5 £5 off until Thu 31 Dec (start 14 Dec, 18 days, live in today's read) · URFIRST10 £10 / WELCOMEUR 10% on a first booking over £100 (ladder 3abaa1d5) · one code per booking
+challenge: none (Tuesday – Thu/Sat only)
+search phrases: cheap heathrow parking (SearchConsole 28d 206 impr + variants), heathrow parking charges (54)
+link: parking → https://www.urbook.co.uk/ + guide https://www.urbooktravel.com/guides/how-early-to-arrive-at-heathrow (YouTube clickable; IG/TikTok site as text, guide "on our profile")
+tag: Instagram @heathrow_airport (KnowledgeBase social-tags) · TikTok/YouTube none · IG location left out (KB bddbd4b9)
+photos: backgrounds/airport/pexels-2833379 (x2, frame 1 + loop), flight/pexels-735236, flight/pexels-1973183, ads/parking/airport-terminal_portrait, parking/pexels-18344080 – closest match: parking/airport pool all used within 28 days; parking/pexels-16896042 and ads multistorey rejected (readable plates, faces)
+storyboard: WARN only (no FAIL; red boxes = bag/floor false positives) · 6 beats · 21.7 s · -14.3 LUFS
+beats: PASS 17.8 s script (hook 2.9 s) · caption: READY · human 78.0 PASS · compliance: PASS
+AI label: synthetic voice + AI-made mascot art → IG isAiGenerated true, TikTok isAigc true, YouTube isAiGeneratedContent true
+youtube title: Heathrow Meet & Greet after New Year: the two calls to make
+tiktok title: Nobody tells you it's two calls at Heathrow
