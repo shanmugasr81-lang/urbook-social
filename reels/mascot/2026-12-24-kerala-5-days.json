@@ -1,0 +1,12 @@
+{
+ "lines": [
+  {"who": "poppy", "say": "Stop spending New Year in grey London.", "bg": "backgrounds/airport/pexels-13716228.jpg"},
+  {"who": "bea", "say": "Where are we going, Mummy?", "bg": "backgrounds/flight/pexels-33976726.jpg"},
+  {"who": "poppy", "say": "Kerala, five days. Day one, Munnar's misty tea hills.", "bg": "backgrounds/holiday/packages/india-kerala-munnar.jpg"},
+  {"who": "alfie", "say": "Day three, a night on a houseboat in Alleppey.", "bg": "backgrounds/holiday/unsplash-ii0oWs5abCo.jpg"},
+  {"who": "poppy", "say": "A private car and driver for every drive. Flights not included.", "bg": "backgrounds/flight/pexels-735236.jpg"},
+  {"who": "poppy", "say": "Book at urbooktravel.com. Swap grey London for Kerala.", "bg": "backgrounds/holiday/unsplash-ii0oWs5abCo.jpg"}
+ ],
+ "end": {"title": "urbooktravel.com", "sub": "Kerala in 5 days · Munnar · Alleppey · Fort Kochi", "code": "XMAS5 · £5 off until 31 Dec"},
+ "music": "audio/08-spice-route.m4a"
+}

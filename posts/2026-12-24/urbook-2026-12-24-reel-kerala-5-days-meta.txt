@@ -1,0 +1,19 @@
+reel: family reel (Alfie, Poppy, Bea) – tools/video/family_reel.py reels/mascot/2026-12-24-kerala-5-days.json (lesson 87b8c26a); two-pass loudnorm to -14.7 LUFS; SRT from faster-whisper word timings anchored on each line's first two words
+voice: Kokoro bf_emma / bf_lily / bm_george (family_reel) · music: audio/08-spice-route.m4a (last used 2026-12-12; not in the last 7 posts; fits India)
+plan: Thursday · Holiday dream + challenge (v13.2 B; Thursday = holiday day, lesson adcfe674) · segment: London couples and families who want a short winter-sun escape · offer stage: Attraction (XMAS5 / URFIRST10 / WELCOMEUR) – test variable: grey-London problem opener on a holiday reel (lesson 659e7e1c says holiday openers without a problem lost)
+hook: Stop spending New Year in grey London. (spoken + on screen, 7 words; hookscore 83.2 STRONG; 12 tried over 2 rounds, formulas #2 #20 #10 #12 #13; next best 83.2 "Stop spending January in grey London." / 80.8 "You don't need 3 weeks for Kerala.")
+hook formula: #2 Negative Command (last post 12-22: #3 Nobody Tells You) · loop: last line "Swap grey London for Kerala."
+learned from: I-20261220-3 (learn-social: Kerala in 5 days, day by day, Poppy, ask "Hills or houseboat?") · lessons: 659e7e1c, 87b8c26a, adcfe674, 52452a40, 3abaa1d5, b0740cfb, ee211242, 0216a13f, 2c8d4cea, 8d0cb875, d2442f10, 61a39d96, 20dc0570
+facts: live wix."Holidays" row 48a3f9b1 "South India Backwaters and Hill Station – Kochi, Munnar and Alleppey" (read 24 Dec 2026): 5 days/4 nights, Munnar 2N, Alleppey houseboat 1N, Fort Kochi 1N; day-by-day as itinerary; private air-conditioned car with driver; hotels + houseboat, daily breakfast; flights not included
+price: none shown
+offer: XMAS5 £5 off until Thu 31 Dec (start 14 Dec, 18 days, live in today's read) · URFIRST10 £10 / WELCOMEUR 10% on a first booking over £100 (ladder 3abaa1d5) · one code per booking
+challenge: Eravikulam is home to a rare mountain goat. What's it called? · answer: Nilgiri tahr · source: https://www.keralatourism.org/photo-gallery/nilgiri-tahr/2281 (Kerala Tourism, official) + live Holidays itinerary
+search phrases: winter holidays in India (SearchConsole 28d "winter holidays india" 10 impr + variants), South India holidays
+link: holidays → https://www.urbooktravel.com/ + guide https://www.urbooktravel.com/guides/south-india-holiday-packages-from-london (both 200; YouTube clickable with utm; IG/TikTok site as text, guide "on our profile")
+tag: Instagram @incredibleindia (KnowledgeBase social-tags dc2aabb5) · TikTok/YouTube none
+photos: backgrounds/airport/pexels-13716228 (frame 1), flight/pexels-33976726, holiday/packages/india-kerala-munnar, holiday/unsplash-ii0oWs5abCo (x2, houseboat + loop), flight/pexels-735236 – closest match: only 2 real Kerala photos in the library (india-classic-south is the same houseboat image; india-temple-coast is Kanyakumari, not on this trip)
+storyboard: WARN only (no FAIL; long hook 7 words, 2–3 caption lines) · 6 beats · 22.9 s · -14.7 LUFS
+beats: PASS 18.2 s script (hook 2.5 s, loop) · caption: READY · human 82.3 PASS · compliance: PASS
+AI label: synthetic voice + AI-made mascot art → IG isAiGenerated true, TikTok isAigc true, YouTube isAiGeneratedContent true
+youtube title: Kerala in 5 days from the UK: Munnar tea hills, a houseboat and Fort Kochi
+tiktok title: Stop spending New Year in grey London
