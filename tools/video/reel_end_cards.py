@@ -55,7 +55,10 @@ def why(name,head,link,ticks,offers,foot='One code per booking'):
         d.text((x,yy+26),t,font=fc,fill=(196,84,0),anchor='lm'); d.text((x+fc.getlength(t),yy+26),txt,font=f2,fill=NAVY,anchor='lm'); yy+=58
     d.text((W/2,Y+h+14),foot,font=F(28,'600SemiBold'),fill=(200,214,230),anchor='ma')
     print(name,Y+h+50,H-f.height-8); im.convert('RGB').save(f'{out}/{name}.png')
-N=[('URFIRST10','£10 off first booking over £100'),('URBACK5','£5 off when you come back')]
+# URBACK5 is a private code (Shan, 21 Oct 2026): never on a public card
+N=[('URFIRST10','£10 off first booking over £100')]
+card('end-parking',['Book your','Heathrow parking'],'urbook.co.uk','Holidays: urbooktravel.com',N)
+card('end-holiday',['Book your next','family holiday'],'urbooktravel.com','Heathrow parking: urbook.co.uk',N)
 why('why-parking','Heathrow parking','urbook.co.uk',['No booking fee','All parking types in one place','Earn UrMoney rewards'],N)
 why('why-holiday','Your next holiday','urbooktravel.com',['No booking fee','Holiday, parking and taxi together','Trips tailored your way'],N)
 why('why-taxi','Airport taxis','urbooktravel.com',['Price shown before you pay','Private car, door to door','Licensed operator'],N)
