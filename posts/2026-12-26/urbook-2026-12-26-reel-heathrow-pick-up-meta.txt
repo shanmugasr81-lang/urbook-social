@@ -1,0 +1,19 @@
+reel: family reel (Alfie, Poppy, Bea) – tools/video/family_reel.py reels/mascot/2026-12-26-heathrow-pick-up.json (lesson 87b8c26a); two-pass loudnorm to -14.4 LUFS; SRT from faster-whisper word timings anchored on each line's first two words
+voice: Kokoro bm_george / bf_lily / bf_emma (family_reel) · music: audio/10-city-pulse.m4a (last used 2026-12-10; not in the last 7 posts; fits a city taxi topic)
+plan: Saturday · Transfers / family logistics + challenge (v13.2 B; Saturday = parking/transfer day, lesson adcfe674) · segment: London families flying home to Heathrow after New Year · offer stage: Attraction (XMAS5 / URFIRST10 / WELCOMEUR) · test variable: airport-taxi fix instead of a parking fix on a Heathrow problem→fix reel (lesson 659e7e1c)
+hook: Your lift can't stop at Heathrow arrivals. (spoken + on screen, 7 words, 42 chars; hookscore 81.4 STRONG; 12 tried over 2 rounds, formulas #3 #7 #10 #12 #20; next best 81.4 "Nobody can collect you at Heathrow's kerb." – "Nobody" overstates, black-cab ranks exist; first pick "Your lift can't stop outside Heathrow arrivals." 81.4 ran to 4 lines = storyboard FAIL, shortened)
+hook formula: #7 Wrong Way, Right Way (problem → fix) (last post 12-24: #2 Negative Command) · loop: last line "Nobody waits outside arrivals."
+learned from: I-20261220-2 (learn-social: Heathrow problem→fix with Alfie, flying back after New Year; adapted from parking to an airport taxi) · lessons: 659e7e1c, 87b8c26a, adcfe674, 52452a40, 3abaa1d5, b0740cfb, d2a44421, ee211242, 0216a13f, 2c8d4cea, 8d0cb875, e46d9b09
+facts: urbooktravel.com guide heathrow-drop-off-charge (wix."Articles", modified 25 Dec 2026): no waiting or pick-ups in the terminal drop-off areas, pick-ups in Terminal Parking or Park & Ride car parks, drop-off charge on every entry; KnowledgeBase 46c653c3 (heathrow.com, 14 Dec) agrees. Airport taxis sold on urbooktravel.com (lesson d2a44421); door to door, 2–8 passengers (brand facts / guide holiday-parking-and-transfer-one-booking). "both car parks charge" dropped – Park & Ride has a free first 29 min (KB 46c653c3).
+price: none shown (only code values and the £50 draw)
+offer: XMAS5 £5 off until Thu 31 Dec (start 14 Dec, 18 days, live in today's read) · URFIRST10 £10 / WELCOMEUR 10% on a first booking over £100 (ladder 3abaa1d5) · one code per booking
+challenge: What year did Heathrow's Terminal 1 close? · answer: 2015 (29 June 2015) · source: https://www.heathrow.com/heathrow-blog/end-of-an-era-demolition-of-terminal-1 + https://www.businesstraveller.com/news/2015/06/29/heathrow-t1-closes-today/ (search results, 26 Dec 2026)
+search phrases: heathrow pick up (SearchConsole 28d "heathrow terminal 3 pick up charges" 49 impr), heathrow drop off charge (84)
+link: airport taxi → https://www.urbooktravel.com/ + guide https://www.urbooktravel.com/guides/heathrow-drop-off-charge (both 200; YouTube clickable with utm; IG/TikTok site as text, guide "on our profile")
+tag: Instagram @heathrow_airport (KnowledgeBase social-tags 75156eec) · TikTok/YouTube none · IG location left out (KB bddbd4b9)
+photos: backgrounds/transfer/pexels-39075475 (x2, frame 1 + loop: minibus at an airport kerb), flight/pexels-18090300, parking/pexels-17051849, airport/pexels-1381416, transfers/photos/Transfers7-hd – closest match (airport/parking pool used within 28 days; transfer/pexels-12689746 rejected: US yellow cab with a company name)
+storyboard: WARN only (no FAIL) · 6 beats · 23.1 s · -14.4 LUFS
+beats: PASS 18.4 s script (hook 2.5 s, loop) · caption: READY · human 86.1 PASS · compliance: PASS
+AI label: synthetic voice + AI-made mascot art → IG isAiGenerated true, TikTok isAigc true, YouTube isAiGeneratedContent true
+youtube title: Heathrow pick-ups after New Year: why your lift can't stop at arrivals
+tiktok title: Your lift can't stop at Heathrow arrivals
